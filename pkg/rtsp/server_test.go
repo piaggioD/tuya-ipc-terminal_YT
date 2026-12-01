@@ -3,6 +3,7 @@ package rtsp
 import (
 	"bufio"
 	"encoding/binary"
+	"errors"
 	"io"
 	"net"
 	"strings"
@@ -211,6 +212,66 @@ func TestAddClientReturnsWhileWebRTCStartupWaits(t *testing.T) {
 	case <-time.After(time.Second):
 		t.Fatal("WebRTC startup did not finish after being released")
 	}
+}
+
+func TestStartupFailureRetiresStreamBeforeClientRetry(t *testing.T) {
+	server := &RTSPServer{clients: make(map[string]*RTSPClient), streams: make(map[string]*CameraStream)}
+	stream, err := server.getOrCreateStream(
+		&storage.CameraInfo{DeviceID: "camera", DeviceName: "Camera"}, "hd", nil,
+	)
+	if err != nil {
+		t.Fatal(err)
+	}
+	stream.mutex.Lock()
+	stream.starting = true
+	stream.mutex.Unlock()
+
+	startupEntered := make(chan struct{})
+	finishStartup := make(chan struct{})
+	startupFinished := make(chan struct{})
+	go func() {
+		stream.startStreamWith(func() error {
+			close(startupEntered)
+			<-finishStartup
+			return errors.New("camera disconnected during startup")
+		})
+		close(startupFinished)
+	}()
+	<-startupEntered
+
+	stream.webrtcBridge.session.Load().handleError(
+		"mqtt_camera_disconnect", errors.New("camera client disconnected"),
+	)
+
+	deadline := time.Now().Add(5 * time.Second)
+	for {
+		server.mutex.RLock()
+		current := server.streams[stream.streamId]
+		server.mutex.RUnlock()
+		if current == nil {
+			break
+		}
+		if time.Now().After(deadline) {
+			t.Fatal("failed startup stream remained in the server map")
+		}
+		time.Sleep(time.Millisecond)
+	}
+
+	retry, err := server.getOrCreateStream(stream.camera, stream.resolution, stream.user)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if retry == stream {
+		t.Fatal("client retry reused the failed startup stream")
+	}
+
+	close(finishStartup)
+	select {
+	case <-startupFinished:
+	case <-time.After(5 * time.Second):
+		t.Fatal("failed startup did not finish")
+	}
+	retry.Stop()
 }
 
 func TestRemoveClientDoesNotHoldServerLockDuringStreamCleanup(t *testing.T) {
