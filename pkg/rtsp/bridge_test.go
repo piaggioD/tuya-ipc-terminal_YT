@@ -1,7 +1,6 @@
 package rtsp
 
 import (
-	"context"
 	"errors"
 	"fmt"
 	"net"
@@ -160,36 +159,6 @@ func TestLowPowerStartupStopsAfterMaxAttempts(t *testing.T) {
 	}
 	if got := attempts.Load(); got != lowPowerStartupMaxAttempts {
 		t.Fatalf("startup attempts = %d, want limit %d", got, lowPowerStartupMaxAttempts)
-	}
-}
-
-func TestRetryLowPowerWakeupsUntilCanceled(t *testing.T) {
-	ctx, cancel := context.WithCancel(context.Background())
-	attempts := make(chan int, 3)
-	done := make(chan struct{})
-
-	go func() {
-		defer close(done)
-		retryLowPowerWakeups(ctx, 10*time.Millisecond, func(context.Context) error {
-			return nil
-		}, func(attempt int, _ error) {
-			attempts <- attempt
-			if attempt == 4 {
-				cancel()
-			}
-		})
-	}()
-
-	select {
-	case <-done:
-	case <-time.After(time.Second):
-		cancel()
-		t.Fatal("wake retries did not stop after cancellation")
-	}
-
-	got := []int{<-attempts, <-attempts, <-attempts}
-	if want := []int{2, 3, 4}; !reflect.DeepEqual(got, want) {
-		t.Fatalf("wake attempts = %v, want %v", got, want)
 	}
 }
 

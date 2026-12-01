@@ -10,10 +10,9 @@ are releases of the original project,
 
 ### Fixed
 
-- Retry the Tuya low-power wake signal every 6 seconds while waiting for a
-  solar or battery-powered camera to establish its WebRTC stream, and create
-  a fresh WebRTC session after a startup disconnect (up to three attempts
-  within 60 seconds).
+- Retry the WebRTC offer with a fresh session after a low-power camera
+  disconnects during startup, up to three attempts within 60 seconds. Each
+  attempt sends the Tuya wake signal before its offer.
 
 ## [0.5.0] - 2026-11-27
 

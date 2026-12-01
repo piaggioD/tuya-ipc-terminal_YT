@@ -138,8 +138,6 @@ func (wb *bridgeSession) active() bool {
 var startTimeout = 30 * time.Second
 
 const (
-	lowPowerWakeRetryInterval  = 6 * time.Second
-	lowPowerWakeRetryTimeout   = 5 * time.Second
 	lowPowerStartupMaxAttempts = 3
 	lowPowerStartupTimeout     = 60 * time.Second
 )
@@ -147,34 +145,6 @@ const (
 var lowPowerStartupRetryDelay = time.Second
 
 var errCameraClientDisconnected = errors.New("camera client disconnected")
-
-func retryLowPowerWakeups(
-	ctx context.Context,
-	interval time.Duration,
-	wake func(context.Context) error,
-	onAttempt func(int, error),
-) {
-	timer := time.NewTimer(interval)
-	defer timer.Stop()
-
-	attempt := 1
-	for {
-		select {
-		case <-ctx.Done():
-			return
-		case <-timer.C:
-			attempt++
-			wakeCtx, cancel := context.WithTimeout(ctx, lowPowerWakeRetryTimeout)
-			err := wake(wakeCtx)
-			cancel()
-			if ctx.Err() != nil {
-				return
-			}
-			onAttempt(attempt, err)
-			timer.Reset(interval)
-		}
-	}
-}
 
 // waitFor waits for w, but gives up after startTimeout or when Stop is called.
 func (wb *bridgeSession) waitFor(w *utils.Waiter, what string) error {
@@ -394,11 +364,7 @@ func (wb *bridgeSession) start() (err error) {
 		return fmt.Errorf("failed to create offer: %v", err)
 	}
 
-	if lowPower {
-		err = wb.waitForLowPowerCamera()
-	} else {
-		err = wb.waitFor(&wb.waiter, "the camera stream")
-	}
+	err = wb.waitFor(&wb.waiter, "the camera stream")
 	if err != nil {
 		return fmt.Errorf("failed to establish connection: %w", err)
 	}
@@ -409,31 +375,6 @@ func (wb *bridgeSession) start() (err error) {
 	}
 
 	return nil
-}
-
-func (wb *bridgeSession) waitForLowPowerCamera() error {
-	retryCtx, cancel := context.WithCancel(wb.ctx)
-	done := make(chan struct{})
-	go func() {
-		defer close(done)
-		retryLowPowerWakeups(
-			retryCtx,
-			lowPowerWakeRetryInterval,
-			wb.cameraClient.WakeUp,
-			func(attempt int, err error) {
-				if err != nil {
-					wb.logEvent("camera_wakeup mode=low_power retry=%d error=%q", attempt, err)
-					return
-				}
-				wb.logEvent("camera_wakeup mode=low_power retry=%d", attempt)
-			},
-		)
-	}()
-
-	err := wb.waitFor(&wb.waiter, "the camera stream")
-	cancel()
-	<-done
-	return err
 }
 
 func (wb *WebRTCBridge) Stop() {
