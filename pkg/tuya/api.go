@@ -261,9 +261,10 @@ type VideoSkill struct {
 }
 
 type Skill struct {
-	WebRTC int          `json:"webrtc"`
-	Audios []AudioSkill `json:"audios"`
-	Videos []VideoSkill `json:"videos"`
+	WebRTC   int          `json:"webrtc"`
+	LowPower int          `json:"lowPower,omitempty"`
+	Audios   []AudioSkill `json:"audios"`
+	Videos   []VideoSkill `json:"videos"`
 }
 
 type AudioAttributes struct {

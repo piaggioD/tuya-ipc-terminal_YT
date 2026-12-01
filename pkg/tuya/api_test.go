@@ -2,6 +2,7 @@ package tuya
 
 import (
 	"context"
+	"encoding/json"
 	"errors"
 	"net/http"
 	"net/http/httptest"
@@ -10,6 +11,16 @@ import (
 	"testing"
 	"time"
 )
+
+func TestSkillParsesLowPowerFlag(t *testing.T) {
+	var skill Skill
+	if err := json.Unmarshal([]byte(`{"lowPower":1}`), &skill); err != nil {
+		t.Fatal(err)
+	}
+	if skill.LowPower != 1 {
+		t.Fatalf("LowPower = %d, want 1", skill.LowPower)
+	}
+}
 
 func testServerHost(server *httptest.Server) string {
 	return strings.TrimPrefix(server.URL, "https://")

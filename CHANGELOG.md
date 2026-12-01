@@ -8,6 +8,11 @@ are releases of the original project,
 
 ## [Unreleased]
 
+### Fixed
+
+- Retry the Tuya low-power wake signal every 6 seconds while waiting for a
+  solar or battery-powered camera to establish its WebRTC stream.
+
 ## [0.5.0] - 2026-11-27
 
 ### Added

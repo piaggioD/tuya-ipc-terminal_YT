@@ -1,6 +1,7 @@
 package rtsp
 
 import (
+	"context"
 	"errors"
 	"net"
 	"reflect"
@@ -100,6 +101,36 @@ func TestWaitForTimesOut(t *testing.T) {
 	}
 	if elapsed := time.Since(start); elapsed > 2*time.Second {
 		t.Fatalf("waitFor took %s with a %s timeout", elapsed, startTimeout)
+	}
+}
+
+func TestRetryLowPowerWakeupsUntilCanceled(t *testing.T) {
+	ctx, cancel := context.WithCancel(context.Background())
+	attempts := make(chan int, 3)
+	done := make(chan struct{})
+
+	go func() {
+		defer close(done)
+		retryLowPowerWakeups(ctx, 10*time.Millisecond, func(context.Context) error {
+			return nil
+		}, func(attempt int, _ error) {
+			attempts <- attempt
+			if attempt == 4 {
+				cancel()
+			}
+		})
+	}()
+
+	select {
+	case <-done:
+	case <-time.After(time.Second):
+		cancel()
+		t.Fatal("wake retries did not stop after cancellation")
+	}
+
+	got := []int{<-attempts, <-attempts, <-attempts}
+	if want := []int{2, 3, 4}; !reflect.DeepEqual(got, want) {
+		t.Fatalf("wake attempts = %v, want %v", got, want)
 	}
 }
 

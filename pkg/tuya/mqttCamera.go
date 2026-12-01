@@ -2,9 +2,11 @@ package tuya
 
 import (
 	"context"
+	"encoding/binary"
 	"encoding/json"
 	"errors"
 	"fmt"
+	"hash/crc32"
 	"strings"
 	"time"
 	"tuya-ipc-terminal/pkg/core"
@@ -97,6 +99,40 @@ func (c *MQTTCameraClient) SendOffer(ctx context.Context, sdp string, streamReso
 		Replay:            Replay{IsReplay: 0},
 		DatachannelEnable: isHEVC,
 	}, 0)
+}
+
+// WakeUp sends Tuya's low-power wake signal for a battery-powered camera.
+func (c *MQTTCameraClient) WakeUp(ctx context.Context) error {
+	if err := ctx.Err(); err != nil {
+		return err
+	}
+	if c.mqttClient == nil || c.mqttClient.mqtt == nil {
+		return errors.New("MQTT client is not available")
+	}
+	if c.mqttClient.closed.Load() {
+		return errors.New("mqtt client is closed, cannot wake camera")
+	}
+	if c.deviceId == "" {
+		return errors.New("cannot wake camera without a device ID")
+	}
+	if c.webrtcConfig == nil || c.webrtcConfig.LocalKey == "" {
+		return errors.New("cannot wake camera without a Tuya local key")
+	}
+
+	payload := make([]byte, 4)
+	binary.BigEndian.PutUint32(payload, crc32.ChecksumIEEE([]byte(c.webrtcConfig.LocalKey)))
+
+	token := c.mqttClient.mqtt.Publish("m/w/"+c.deviceId, 1, false, payload)
+	select {
+	case <-ctx.Done():
+		return ctx.Err()
+	case <-token.Done():
+	}
+	if err := token.Error(); err != nil {
+		return fmt.Errorf("failed to publish camera wake-up: %w", err)
+	}
+
+	return nil
 }
 
 // SendCandidate sends an ICE candidate, stopping the publish wait on cancellation.
