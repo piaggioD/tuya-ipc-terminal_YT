@@ -39,6 +39,7 @@ type WebRTCBridge struct {
 	connected       bool
 	stopped         bool
 	closing         atomic.Bool
+	lowPowerStartup atomic.Bool
 	closeOnce       sync.Once
 	shutdownLogOnce sync.Once
 	mutex           sync.RWMutex
@@ -79,6 +80,8 @@ type bridgeSession struct {
 	closing                     atomic.Bool
 	stateMutex                  sync.Mutex
 	ready                       bool
+	lowPower                    bool
+	startupDeadline             time.Time
 	failure                     error
 	mediaMutex                  sync.RWMutex
 	videoSSRC                   atomic.Uint32
@@ -134,6 +137,15 @@ func (wb *bridgeSession) active() bool {
 // camera that never completes the handshake cannot keep a stream "starting".
 var startTimeout = 30 * time.Second
 
+const (
+	lowPowerStartupMaxAttempts = 3
+	lowPowerStartupTimeout     = 60 * time.Second
+)
+
+var lowPowerStartupRetryDelay = time.Second
+
+var errCameraClientDisconnected = errors.New("camera client disconnected")
+
 // waitFor waits for w, but gives up after startTimeout or when Stop is called.
 func (wb *bridgeSession) waitFor(w *utils.Waiter, what string) error {
 	ch := w.WaitChan()
@@ -141,7 +153,22 @@ func (wb *bridgeSession) waitFor(w *utils.Waiter, what string) error {
 		return w.Wait() // already finished
 	}
 
-	timer := time.NewTimer(startTimeout)
+	timeout := startTimeout
+	if !wb.startupDeadline.IsZero() {
+		remaining := time.Until(wb.startupDeadline)
+		if remaining <= 0 {
+			timeout = 0
+		} else if remaining < timeout {
+			timeout = remaining
+		}
+	}
+	if timeout <= 0 {
+		w.Done(fmt.Errorf("timed out after %s waiting for %s", lowPowerStartupTimeout, what))
+		<-ch
+		return w.Wait()
+	}
+
+	timer := time.NewTimer(timeout)
 	defer timer.Stop()
 
 	var err error
@@ -151,7 +178,7 @@ func (wb *bridgeSession) waitFor(w *utils.Waiter, what string) error {
 	case <-wb.ctx.Done():
 		err = errors.New("bridge stopped")
 	case <-timer.C:
-		err = fmt.Errorf("timed out after %s waiting for %s", startTimeout, what)
+		err = fmt.Errorf("timed out after %s waiting for %s", timeout, what)
 	}
 
 	// Release the goroutine behind WaitChan.
@@ -176,18 +203,47 @@ func (wb *WebRTCBridge) Start() (err error) {
 
 	core.Logger.Info().Msgf("Starting WebRTC bridge for camera: %s", wb.camera.DeviceName)
 	s := wb.session.Load()
-	if err = wb.setupSession(s); err == nil {
-		err = s.markReady()
-	}
-	if err != nil {
-		wb.logShutdown("start", err)
-		wb.closeResources()
-		return err
+	startupDeadline := time.Now().Add(lowPowerStartupTimeout)
+	for attempt := 1; ; attempt++ {
+		s.startupDeadline = startupDeadline
+		err = wb.setupSession(s)
+		if err == nil {
+			err = s.markReady()
+		}
+		if err == nil {
+			break
+		}
+
+		if !s.lowPower || !errors.Is(err, errCameraClientDisconnected) ||
+			attempt >= lowPowerStartupMaxAttempts || time.Until(startupDeadline) <= 0 {
+			wb.logShutdown("start", err)
+			wb.closeResources()
+			wb.lowPowerStartup.Store(false)
+			return err
+		}
+
+		wb.logEvent("low_power_startup_retry attempt=%d error=%q", attempt+1, err)
+		s.close()
+		if err = waitRenewalDelay(wb.ctx, lowPowerStartupRetryDelay); err != nil {
+			wb.closeResources()
+			wb.lowPowerStartup.Store(false)
+			return err
+		}
+		if wb.ctx.Err() != nil {
+			wb.closeResources()
+			wb.lowPowerStartup.Store(false)
+			return errors.New("bridge stopped")
+		}
+		s = wb.newSession()
+		s.startupDeadline = startupDeadline
+		wb.session.Store(s)
 	}
 	if wb.ctx.Err() != nil {
 		wb.closeResources()
+		wb.lowPowerStartup.Store(false)
 		return errors.New("bridge stopped")
 	}
+	wb.lowPowerStartup.Store(false)
 	wb.connected = true
 	core.Logger.Info().Msgf("WebRTC bridge started successfully for camera: %s", wb.camera.DeviceName)
 	return nil
@@ -270,7 +326,8 @@ func (wb *bridgeSession) start() (err error) {
 		return errors.New("/hd-lan requires an H.264 SD stream")
 	}
 
-	core.Logger.Info().Msgf("Stream settings - Resolution: %s, Type: %d, HEVC: %v", wb.resolution, wb.streamType, wb.isHEVC)
+	core.Logger.Info().Msgf("Stream settings - Resolution: %s, Type: %d, HEVC: %v, LowPower: %d",
+		wb.resolution, wb.streamType, wb.isHEVC, skill.LowPower)
 
 	// Setup WebRTC peer connection
 	if err := wb.ctx.Err(); err != nil {
@@ -286,6 +343,19 @@ func (wb *bridgeSession) start() (err error) {
 	}
 	wb.setupMQTTCameraClient(&webRTCConfig.Result)
 
+	lowPower := skill.LowPower > 0
+	wb.lowPower = lowPower
+	if lowPower {
+		wb.WebRTCBridge.lowPowerStartup.Store(true)
+		wb.logEvent("camera_wakeup mode=low_power")
+		wakeCtx, cancel := context.WithTimeout(wb.ctx, 5*time.Second)
+		err := wb.cameraClient.WakeUp(wakeCtx)
+		cancel()
+		if err != nil {
+			return fmt.Errorf("failed to wake low-power camera: %w", err)
+		}
+	}
+
 	// Create and send offer
 	if err := wb.ctx.Err(); err != nil {
 		return err
@@ -294,8 +364,9 @@ func (wb *bridgeSession) start() (err error) {
 		return fmt.Errorf("failed to create offer: %v", err)
 	}
 
-	if err = wb.waitFor(&wb.waiter, "the camera stream"); err != nil {
-		return fmt.Errorf("failed to establish connection: %v", err)
+	err = wb.waitFor(&wb.waiter, "the camera stream")
+	if err != nil {
+		return fmt.Errorf("failed to establish connection: %w", err)
 	}
 	if wb.resolution == lanHDResolution {
 		if err = wb.waitFor(&wb.lanHDReady, "HEVC parameters and a keyframe"); err != nil {
@@ -667,7 +738,7 @@ func (wb *bridgeSession) setupMQTTCameraClient(webRTCConfig *tuya.WebRTCConfig) 
 	wb.cameraClient.HandleDisconnect = func() {
 		// Stop resets the state; setting connected here (without the lock)
 		// made Stop skip the cleanup and leak the connection.
-		wb.handleError("mqtt_camera_disconnect", errors.New("camera client disconnected"))
+		wb.handleError("mqtt_camera_disconnect", errCameraClientDisconnected)
 	}
 	wb.mqttClient.AddCameraClient(wb.cameraClient.SessionId, wb.cameraClient)
 }
@@ -950,10 +1021,7 @@ func (wb *bridgeSession) handleError(source string, err error) {
 	wb.stateMutex.Unlock()
 	wb.waiter.Done(err)
 	wb.lanHDReady.Done(err)
-	if !ready {
-		return
-	}
-	if wb.resolution == "hd" && wb.isHEVC &&
+	if ready && wb.resolution == "hd" && wb.isHEVC &&
 		(source == "data_channel_error" || source == "data_channel_close" ||
 			source == "peer_failed" || source == "peer_closed") {
 		go wb.WebRTCBridge.renew(wb, source, err)
@@ -988,6 +1056,9 @@ func waitRenewalDelay(ctx context.Context, delay time.Duration) error {
 
 func (wb *WebRTCBridge) reportSessionFailure(s *bridgeSession, source string, err error) {
 	if wb.ctx.Err() != nil || wb.session.Load() != s {
+		return
+	}
+	if wb.lowPowerStartup.Load() {
 		return
 	}
 	wb.logShutdown(source, err)

@@ -1,8 +1,11 @@
 package tuya
 
 import (
+	"bytes"
 	"context"
+	"encoding/binary"
 	"errors"
+	"hash/crc32"
 	"strings"
 	"sync"
 	"testing"
@@ -54,6 +57,23 @@ type cancellableTestClient struct {
 	published chan struct{}
 }
 
+type wakeUpTestClient struct {
+	mqtt.Client
+	token    mqtt.Token
+	topic    string
+	qos      byte
+	retained bool
+	payload  []byte
+}
+
+func (c *wakeUpTestClient) Publish(topic string, qos byte, retained bool, payload interface{}) mqtt.Token {
+	c.topic = topic
+	c.qos = qos
+	c.retained = retained
+	c.payload = append([]byte(nil), payload.([]byte)...)
+	return c.token
+}
+
 func (c *cancellableTestClient) Publish(string, byte, bool, interface{}) mqtt.Token {
 	close(c.published)
 	return c.token
@@ -91,6 +111,50 @@ func TestDisconnectPublishTimesOut(t *testing.T) {
 	err := camera.SendDisconnect()
 	if err == nil || !strings.Contains(err.Error(), "timed out") || token.timeout <= 0 {
 		t.Fatalf("SendDisconnect error = %v, timeout = %s", err, token.timeout)
+	}
+}
+
+func TestWakeUpPublishesLocalKeyCRC(t *testing.T) {
+	token := &cancellableTestToken{done: make(chan struct{})}
+	close(token.done)
+	client := &wakeUpTestClient{token: token}
+	const localKey = "local-key"
+	camera := &MQTTCameraClient{
+		mqttClient:   &MQTTClient{mqtt: client},
+		webrtcConfig: &WebRTCConfig{LocalKey: localKey},
+		deviceId:     "camera-id",
+	}
+
+	if err := camera.WakeUp(context.Background()); err != nil {
+		t.Fatal(err)
+	}
+
+	wantPayload := make([]byte, 4)
+	binary.BigEndian.PutUint32(wantPayload, crc32.ChecksumIEEE([]byte(localKey)))
+	if client.topic != "m/w/camera-id" {
+		t.Errorf("wake topic = %q, want %q", client.topic, "m/w/camera-id")
+	}
+	if client.qos != 1 || client.retained {
+		t.Errorf("wake publish options = qos %d, retained %t; want qos 1, retained false", client.qos, client.retained)
+	}
+	if !bytes.Equal(client.payload, wantPayload) {
+		t.Errorf("wake payload = %x, want %x", client.payload, wantPayload)
+	}
+}
+
+func TestWakeUpRequiresLocalKey(t *testing.T) {
+	client := &wakeUpTestClient{token: &cancellableTestToken{done: make(chan struct{})}}
+	camera := &MQTTCameraClient{
+		mqttClient:   &MQTTClient{mqtt: client},
+		webrtcConfig: &WebRTCConfig{},
+		deviceId:     "camera-id",
+	}
+
+	if err := camera.WakeUp(context.Background()); err == nil {
+		t.Fatal("WakeUp succeeded without a Tuya local key")
+	}
+	if client.topic != "" {
+		t.Fatalf("published wake-up to %q without a local key", client.topic)
 	}
 }
 

@@ -8,6 +8,12 @@ are releases of the original project,
 
 ## [Unreleased]
 
+### Fixed
+
+- Retry the WebRTC offer with a fresh session after a low-power camera
+  disconnects during startup, up to three attempts within 60 seconds. Each
+  attempt sends the Tuya wake signal before its offer.
+
 ## [0.5.0] - 2026-11-27
 
 ### Added
