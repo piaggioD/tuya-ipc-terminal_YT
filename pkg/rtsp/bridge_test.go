@@ -3,9 +3,11 @@ package rtsp
 import (
 	"context"
 	"errors"
+	"fmt"
 	"net"
 	"reflect"
 	"strings"
+	"sync/atomic"
 	"testing"
 	"time"
 
@@ -101,6 +103,63 @@ func TestWaitForTimesOut(t *testing.T) {
 	}
 	if elapsed := time.Since(start); elapsed > 2*time.Second {
 		t.Fatalf("waitFor took %s with a %s timeout", elapsed, startTimeout)
+	}
+}
+
+func TestLowPowerStartupRetriesWithFreshSessions(t *testing.T) {
+	oldDelay := lowPowerStartupRetryDelay
+	lowPowerStartupRetryDelay = time.Millisecond
+	defer func() { lowPowerStartupRetryDelay = oldDelay }()
+
+	bridge := newTestBridge()
+	t.Cleanup(bridge.Stop)
+	var attempts atomic.Int32
+	var reported atomic.Int32
+	bridge.OnError = func(error) { reported.Add(1) }
+	bridge.setupSession = func(session *bridgeSession) error {
+		session.lowPower = true
+		bridge.lowPowerStartup.Store(true)
+		if attempts.Add(1) < lowPowerStartupMaxAttempts {
+			bridge.reportSessionFailure(session, "mqtt_camera_disconnect", errCameraClientDisconnected)
+			return fmt.Errorf("failed to establish connection: %w", errCameraClientDisconnected)
+		}
+		return nil
+	}
+
+	if err := bridge.Start(); err != nil {
+		t.Fatalf("Start() error = %v, want success after retry", err)
+	}
+	if got := attempts.Load(); got != lowPowerStartupMaxAttempts {
+		t.Fatalf("startup attempts = %d, want %d", got, lowPowerStartupMaxAttempts)
+	}
+	if got := reported.Load(); got != 0 {
+		t.Fatalf("OnError was called %d times during retryable startup", got)
+	}
+	if !bridge.IsConnected() {
+		t.Fatal("bridge is not connected after successful retry")
+	}
+}
+
+func TestLowPowerStartupStopsAfterMaxAttempts(t *testing.T) {
+	oldDelay := lowPowerStartupRetryDelay
+	lowPowerStartupRetryDelay = time.Millisecond
+	defer func() { lowPowerStartupRetryDelay = oldDelay }()
+
+	bridge := newTestBridge()
+	t.Cleanup(bridge.Stop)
+	var attempts atomic.Int32
+	bridge.setupSession = func(session *bridgeSession) error {
+		session.lowPower = true
+		bridge.lowPowerStartup.Store(true)
+		attempts.Add(1)
+		return fmt.Errorf("failed to establish connection: %w", errCameraClientDisconnected)
+	}
+
+	if err := bridge.Start(); !errors.Is(err, errCameraClientDisconnected) {
+		t.Fatalf("Start() error = %v, want camera disconnect", err)
+	}
+	if got := attempts.Load(); got != lowPowerStartupMaxAttempts {
+		t.Fatalf("startup attempts = %d, want limit %d", got, lowPowerStartupMaxAttempts)
 	}
 }
 

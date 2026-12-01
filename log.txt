@@ -1,61 +1,61 @@
-21:12:17.796 INF Starting RTSP server on localhost:8554...
-21:12:17.797 INF RTSP Server started on [::]:8554
-21:12:17.797 INF Available endpoints:
-21:12:17.797 INF   rtsp://localhost:8554/kopec/hd (kopec)
-21:12:17.797 INF   rtsp://localhost:8554/kopec/sd (kopec)
-21:12:17.797 INF   rtsp://localhost:8554/LSC_Smart_Connect_1080P_IP_Indoor_Mini_4/hd (LSC Smart Connect 1080P IP Indoor Mini 4)
-21:12:17.797 INF   rtsp://localhost:8554/LSC_Smart_Connect_1080P_IP_Indoor_Mini_4/sd (LSC Smart Connect 1080P IP Indoor Mini 4)
-21:12:17.797 INF   rtsp://localhost:8554/desktop/hd (desktop)
-21:12:17.797 INF   rtsp://localhost:8554/desktop/sd (desktop)
-21:12:17.797 INF   rtsp://localhost:8554/hniezdo_/hd (hniezdo )
-21:12:17.797 INF   rtsp://localhost:8554/hniezdo_/sd (hniezdo )
-21:12:17.797 INF   rtsp://localhost:8554/zradlo/hd (zradlo)
-21:12:17.797 INF   rtsp://localhost:8554/zradlo/sd (zradlo)
-21:12:17.797 INF   rtsp://localhost:8554/kurata/hd (kurata)
-21:12:17.797 INF   rtsp://localhost:8554/kurata/sd (kurata)
-21:12:17.797 INF   rtsp://localhost:8554/domcek/hd (domcek)
-21:12:17.797 INF   rtsp://localhost:8554/domcek/sd (domcek)
-21:12:17.797 INF   rtsp://localhost:8554/dvor/hd (dvor)
-21:12:17.797 INF   rtsp://localhost:8554/dvor/sd (dvor)
-21:12:17.798 INF RTSP server is running. Press Ctrl+C to stop.
-21:12:28.510 INF New RTSP connection established, session=0100077bd052b87b
+21:34:44.657 INF Starting RTSP server on localhost:8554...
+21:34:44.657 INF RTSP Server started on [::]:8554
+21:34:44.657 INF Available endpoints:
+21:34:44.657 INF   rtsp://localhost:8554/kopec/hd (kopec)
+21:34:44.657 INF   rtsp://localhost:8554/kopec/sd (kopec)
+21:34:44.657 INF   rtsp://localhost:8554/LSC_Smart_Connect_1080P_IP_Indoor_Mini_4/hd (LSC Smart Connect 1080P IP Indoor Mini 4)
+21:34:44.657 INF   rtsp://localhost:8554/LSC_Smart_Connect_1080P_IP_Indoor_Mini_4/sd (LSC Smart Connect 1080P IP Indoor Mini 4)
+21:34:44.657 INF   rtsp://localhost:8554/desktop/hd (desktop)
+21:34:44.657 INF   rtsp://localhost:8554/desktop/sd (desktop)
+21:34:44.657 INF   rtsp://localhost:8554/hniezdo_/hd (hniezdo )
+21:34:44.657 INF   rtsp://localhost:8554/hniezdo_/sd (hniezdo )
+21:34:44.657 INF   rtsp://localhost:8554/zradlo/hd (zradlo)
+21:34:44.657 INF   rtsp://localhost:8554/zradlo/sd (zradlo)
+21:34:44.657 INF   rtsp://localhost:8554/kurata/hd (kurata)
+21:34:44.657 INF   rtsp://localhost:8554/kurata/sd (kurata)
+21:34:44.658 INF   rtsp://localhost:8554/domcek/hd (domcek)
+21:34:44.658 INF   rtsp://localhost:8554/domcek/sd (domcek)
+21:34:44.658 INF   rtsp://localhost:8554/dvor/hd (dvor)
+21:34:44.658 INF   rtsp://localhost:8554/dvor/sd (dvor)
+21:34:44.658 INF RTSP server is running. Press Ctrl+C to stop.
+21:35:01.165 INF New RTSP connection established, session=361672a8ce2c119a
 
-21:12:28.510 TRC Received RTSP request:
+21:35:01.165 TRC Received RTSP request:
 OPTIONS rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
 CSeq: 2
 User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
 
-21:12:28.510 INF New RTSP connection for camera: kopec (bf7c11807115bdfc93lktb)
-21:12:28.510 INF Created new stream for camera: kopec
+21:35:01.166 INF New RTSP connection for camera: kopec (bf7c11807115bdfc93lktb)
+21:35:01.166 INF Created new stream for camera: kopec
 
-21:12:28.510 TRC Sending RTSP response:
-21:12:28.511 INF Starting stream for camera: kopec
-21:12:28.511 INF Starting WebRTC bridge for camera: kopec
+21:35:01.166 TRC Sending RTSP response:
 RTSP/1.0 200 OK
 Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:12:28 GMT
+Date: Tue, 01 Dec 2026 20:35:01 GMT
 Public: OPTIONS, DESCRIBE, SETUP, PLAY, TEARDOWN
 CSeq: 2
 
+21:35:01.166 INF Starting stream for camera: kopec
+21:35:01.166 INF Starting WebRTC bridge for camera: kopec
 
-21:12:28.512 TRC Received RTSP request:
+21:35:01.166 TRC Received RTSP request:
 DESCRIBE rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
 CSeq: 3
 User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
 Accept: application/sdp
 
 
-21:12:28.512 TRC Sending RTSP response:
+21:35:01.167 TRC Sending RTSP response:
 RTSP/1.0 200 OK
 Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:12:28 GMT
+Date: Tue, 01 Dec 2026 20:35:01 GMT
+Content-Base: rtsp://127.0.0.1:8554/kopec/hd
 Cache-Control: no-cache
 CSeq: 3
-Content-Base: rtsp://127.0.0.1:8554/kopec/hd
 Content-Length: 497
 Content-Type: application/sdp
 v=0
-o=- 1796155948 1796155948 IN IP4 0.0.0.0
+o=- 1796157301 1796157301 IN IP4 0.0.0.0
 s=Tuya Camera Stream
 c=IN IP4 0.0.0.0
 t=0 0
@@ -76,830 +76,556 @@ a=control:rtsp://127.0.0.1:8554/kopec/hd/backchannel
 a=sendonly
 
 
-21:12:28.513 TRC Received RTSP request:
+21:35:01.167 TRC Received RTSP request:
 SETUP rtsp://127.0.0.1:8554/kopec/hd/video RTSP/1.0
 CSeq: 4
 User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP;unicast;client_port=47644-47645
+Transport: RTP/AVP;unicast;client_port=48804-48805
 
-21:12:28.513 TRC Setup track - Video: true, Audio: false, Backchannel: false
-21:12:28.513 TRC Setup video track - Client RTP port: 47644, RTCP port: 47645
-21:12:28.513 TRC UDP setup - Track type: video=true audio=false backchannel=false, Video port: 47644, Audio port: 0, Server port: 0
-21:12:28.513 TRC Added UDP RTP client 0100077bd052b87b at 127.0.0.1 (video port:47644, audio port:0)
-21:12:28.514 TRC Client 0100077bd052b87b setup count: 1
+21:35:01.167 TRC Setup track - Video: true, Audio: false, Backchannel: false
+21:35:01.168 TRC Setup video track - Client RTP port: 48804, RTCP port: 48805
+21:35:01.168 TRC UDP setup - Track type: video=true audio=false backchannel=false, Video port: 48804, Audio port: 0, Server port: 0
+21:35:01.168 TRC Added UDP RTP client 361672a8ce2c119a at 127.0.0.1 (video port:48804, audio port:0)
+21:35:01.168 TRC Client 361672a8ce2c119a setup count: 1
 
-21:12:28.514 TRC Sending RTSP response:
+21:35:01.168 TRC Sending RTSP response:
 RTSP/1.0 200 OK
 Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:12:28 GMT
+Date: Tue, 01 Dec 2026 20:35:01 GMT
+Session: 361672a8ce2c119a;timeout=60
 CSeq: 4
-Transport: RTP/AVP;unicast;client_port=47644-47645
-Session: 0100077bd052b87b;timeout=60
+Transport: RTP/AVP;unicast;client_port=48804-48805
 
 
-21:12:28.514 TRC Received RTSP request:
+21:35:01.168 TRC Received RTSP request:
 SETUP rtsp://127.0.0.1:8554/kopec/hd/audio RTSP/1.0
-CSeq: 5
 User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP;unicast;client_port=37408-37409
-Session: 0100077bd052b87b
+Transport: RTP/AVP;unicast;client_port=51758-51759
+Session: 361672a8ce2c119a
+CSeq: 5
 
-21:12:28.514 TRC Setup track - Video: false, Audio: true, Backchannel: false
-21:12:28.514 TRC Setup audio track - Client RTP port: 37408, RTCP port: 37409
-21:12:28.514 TRC UDP setup - Track type: video=false audio=true backchannel=false, Video port: 47644, Audio port: 37408, Server port: 0
-21:12:28.514 TRC Added UDP RTP client 0100077bd052b87b at 127.0.0.1 (video port:47644, audio port:37408)
-21:12:28.514 TRC Client 0100077bd052b87b setup count: 2
+21:35:01.168 TRC Setup track - Video: false, Audio: true, Backchannel: false
+21:35:01.168 TRC Setup audio track - Client RTP port: 51758, RTCP port: 51759
+21:35:01.168 TRC UDP setup - Track type: video=false audio=true backchannel=false, Video port: 48804, Audio port: 51758, Server port: 0
+21:35:01.168 TRC Added UDP RTP client 361672a8ce2c119a at 127.0.0.1 (video port:48804, audio port:51758)
+21:35:01.168 TRC Client 361672a8ce2c119a setup count: 2
 
-21:12:28.514 TRC Sending RTSP response:
+21:35:01.169 TRC Sending RTSP response:
 RTSP/1.0 200 OK
 Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:12:28 GMT
+Date: Tue, 01 Dec 2026 20:35:01 GMT
 CSeq: 5
-Transport: RTP/AVP;unicast;client_port=37408-37409
-Session: 0100077bd052b87b;timeout=60
+Transport: RTP/AVP;unicast;client_port=51758-51759
+Session: 361672a8ce2c119a;timeout=60
 
 
-21:12:28.515 TRC Received RTSP request:
+21:35:01.169 TRC Received RTSP request:
 SETUP rtsp://127.0.0.1:8554/kopec/hd/backchannel RTSP/1.0
-CSeq: 6
 User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP;unicast;client_port=58778-58779
-Session: 0100077bd052b87b
+Transport: RTP/AVP;unicast;client_port=58264-58265
+Session: 361672a8ce2c119a
+CSeq: 6
 
-21:12:28.515 TRC Setup track - Video: false, Audio: false, Backchannel: true
-21:12:28.516 TRC Setup UDP backchannel for client 0100077bd052b87b (client ports:58778-58779, server ports:59312-59313)
-21:12:28.516 TRC Setup backchannel track - Client RTP port: 58778, Server RTP port: 59312
-21:12:28.516 TRC UDP setup - Track type: video=false audio=false backchannel=true, Video port: 47644, Audio port: 37408, Server port: 59312
-21:12:28.516 TRC Client 0100077bd052b87b setup count: 3
+21:35:01.169 TRC Setup track - Video: false, Audio: false, Backchannel: true
+21:35:01.169 TRC Setup UDP backchannel for client 361672a8ce2c119a (client ports:58264-58265, server ports:34708-34709)
+21:35:01.169 TRC Setup backchannel track - Client RTP port: 58264, Server RTP port: 34708
+21:35:01.169 TRC UDP setup - Track type: video=false audio=false backchannel=true, Video port: 48804, Audio port: 51758, Server port: 34708
+21:35:01.169 TRC Client 361672a8ce2c119a setup count: 3
 
-21:12:28.516 TRC Sending RTSP response:
+21:35:01.170 TRC Sending RTSP response:
 RTSP/1.0 200 OK
 Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:12:28 GMT
+Date: Tue, 01 Dec 2026 20:35:01 GMT
 CSeq: 6
-Transport: RTP/AVP;unicast;client_port=58778-58779;server_port=59312-59313
-Session: 0100077bd052b87b;timeout=60
+Transport: RTP/AVP;unicast;client_port=58264-58265;server_port=34708-34709
+Session: 361672a8ce2c119a;timeout=60
 
 
-21:12:28.516 TRC Received RTSP request:
+21:35:01.170 TRC Received RTSP request:
 PLAY rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
 CSeq: 7
 User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Session: 0100077bd052b87b
+Session: 361672a8ce2c119a
 Range: npt=0.000-
 
 
-21:12:28.516 TRC Sending RTSP response:
+21:35:01.170 TRC Sending RTSP response:
 RTSP/1.0 200 OK
 Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:12:28 GMT
+Date: Tue, 01 Dec 2026 20:35:01 GMT
 Range: npt=0.000-
 CSeq: 7
-Session: 0100077bd052b87b
+Session: 361672a8ce2c119a
 RTP-Info: url=rtsp://127.0.0.1:8554/kopec/hd;seq=1;rtptime=0
 
-21:12:28.517 INF Starting RTSP stream for client 0100077bd052b87b
-21:12:28.912 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:12:28.510836842Z t=+0.401s mqtt state=connected error=""
-21:12:28.912 TRC Connected to mqtt broker
-21:12:28.912 TRC Subscribing to topic: /av/u/EU179615594873150zHkd2INZpSmYrJjMiVLHPdA1Zbe0
-21:12:28.939 TRC Subscribed
-21:12:29.043 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:12:28.510836842Z t=+0.532s ice_server url="stun:63.185.59.159:3478" ttl_raw=0 fetched_at=2026-12-01T20:12:29.043170707Z
-21:12:29.043 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:12:28.510836842Z t=+0.532s ice_server url="stun:[2a05:d014:afa:af10:b67f:fd17:3ced:761f]:3478" ttl_raw=0 fetched_at=2026-12-01T20:12:29.043170707Z
-21:12:29.043 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:12:28.510836842Z t=+0.532s ice_server url="turn:51.89.10.37:3478" ttl_raw=36000 fetched_at=2026-12-01T20:12:29.043170707Z
-21:12:29.043 INF Stream settings - Resolution: hd, Type: 2, HEVC: false
-21:12:29.044 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:12:28.510836842Z t=+0.533s camera_wakeup mode=low_power
-21:12:29.076 TRC Sending WebRTC offer
-21:12:29.077 TRC Generated ICE candidate: candidate:1263905663 1 udp 2130706431 192.168.100.20 58434 typ host ufrag BcvmjLwEvUzuNCki generation 0
-21:12:29.113 TRC Generated ICE candidate: candidate:2304069726 1 udp 2130706431 100.126.147.98 38618 typ host ufrag BcvmjLwEvUzuNCki generation 0
-21:12:29.146 TRC Generated ICE candidate: candidate:323845327 1 udp 2130706431 fd7a:115c:a1e0::c334:9362 58781 typ host ufrag BcvmjLwEvUzuNCki generation 0
-21:12:29.176 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 45480 typ srflx raddr 192.168.100.20 rport 45480 ufrag BcvmjLwEvUzuNCki generation 0
-21:12:29.206 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 44671 typ srflx raddr 192.168.100.20 rport 44671 ufrag BcvmjLwEvUzuNCki generation 0
-21:12:29.236 TRC Generated ICE candidate: candidate:1830461467 1 udp 1023 51.89.10.37 56751 typ relay raddr 192.168.100.20 rport 38345 ufrag BcvmjLwEvUzuNCki generation 0
-
-21:12:39.028 TRC Received RTSP request:
-TEARDOWN rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Session: 0100077bd052b87b
-CSeq: 8
-
-
-21:12:39.028 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:12:39 GMT
-CSeq: 8
-Session: 0100077bd052b87b
-
-21:12:39.028 INF Tearing down RTSP stream for client 0100077bd052b87b
-21:12:39.028 TRC Removed RTP client 0100077bd052b87b
-21:12:39.029 INF New RTSP connection established, session=e1028678a82c7e80
-
-21:12:39.029 TRC Received RTSP request:
-OPTIONS rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
-CSeq: 2
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-
-21:12:39.030 INF New RTSP connection for camera: kopec (bf7c11807115bdfc93lktb)
-21:12:39.030 TRC Reusing existing stream for camera: kopec
-
-21:12:39.030 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:12:39 GMT
-Public: OPTIONS, DESCRIBE, SETUP, PLAY, TEARDOWN
-CSeq: 2
-
-
-21:12:39.030 TRC Received RTSP request:
-DESCRIBE rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
-CSeq: 3
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Accept: application/sdp
-
-
-21:12:39.030 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:12:39 GMT
-Content-Base: rtsp://127.0.0.1:8554/kopec/hd
-Cache-Control: no-cache
-CSeq: 3
-Content-Length: 497
-Content-Type: application/sdp
-v=0
-o=- 1796155959 1796155959 IN IP4 0.0.0.0
-s=Tuya Camera Stream
-c=IN IP4 0.0.0.0
-t=0 0
-a=control:*
-a=range:npt=0-
-m=video 0 RTP/AVP 96
-a=rtpmap:96 H264/90000
-a=fmtp:96 packetization-mode=1;profile-level-id=42001e
-a=control:rtsp://127.0.0.1:8554/kopec/hd/video
-a=recvonly
-m=audio 0 RTP/AVP 8
-a=rtpmap:8 PCMA/8000
-a=control:rtsp://127.0.0.1:8554/kopec/hd/audio
-a=recvonly
-m=audio 0 RTP/AVP 8
-a=rtpmap:8 PCMA/8000
-a=control:rtsp://127.0.0.1:8554/kopec/hd/backchannel
-a=sendonly
-
-
-21:12:39.031 TRC Received RTSP request:
-SETUP rtsp://127.0.0.1:8554/kopec/hd/video RTSP/1.0
-Transport: RTP/AVP/TCP;unicast;interleaved=0-1
-CSeq: 4
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-
-21:12:39.031 TRC Setup track - Video: true, Audio: false, Backchannel: false
-21:12:39.031 TRC Setup video track - RTP channel: 0, RTCP channel: 1
-21:12:39.031 TRC Added TCP RTP client e1028678a82c7e80 (video channel:0, audio channel:2, back audio channel:4)
-21:12:39.031 TRC Client e1028678a82c7e80 setup count: 1
-
-21:12:39.031 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:12:39 GMT
-CSeq: 4
-Transport: RTP/AVP/TCP;unicast;interleaved=0-1
-Session: e1028678a82c7e80;timeout=60
-
-
-21:12:39.033 TRC Received RTSP request:
-SETUP rtsp://127.0.0.1:8554/kopec/hd/audio RTSP/1.0
-Transport: RTP/AVP/TCP;unicast;interleaved=2-3
-Session: e1028678a82c7e80
-CSeq: 5
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-
-21:12:39.033 TRC Setup track - Video: false, Audio: true, Backchannel: false
-21:12:39.033 TRC Setup audio track - RTP channel: 2, RTCP channel: 3
-21:12:39.033 TRC TCP client e1028678a82c7e80 already exists, updating channels (video:0->0, audio:2->2, back:4->4)
-21:12:39.033 TRC Client e1028678a82c7e80 setup count: 2
-
-21:12:39.033 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:12:39 GMT
-CSeq: 5
-Transport: RTP/AVP/TCP;unicast;interleaved=2-3
-Session: e1028678a82c7e80;timeout=60
-
-
-21:12:39.034 TRC Received RTSP request:
-SETUP rtsp://127.0.0.1:8554/kopec/hd/backchannel RTSP/1.0
-Transport: RTP/AVP/TCP;unicast;interleaved=4-5
-Session: e1028678a82c7e80
-CSeq: 6
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-
-21:12:39.034 TRC Setup track - Video: false, Audio: false, Backchannel: true
-21:12:39.034 TRC Setup backchannel track - RTP channel: 4, RTCP channel: 5
-21:12:39.034 TRC TCP client e1028678a82c7e80 already exists, updating channels (video:0->0, audio:2->2, back:4->4)
-21:12:39.034 TRC Client e1028678a82c7e80 setup count: 3
-
-21:12:39.034 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:12:39 GMT
-CSeq: 6
-Transport: RTP/AVP/TCP;unicast;interleaved=4-5
-Session: e1028678a82c7e80;timeout=60
-
-
-21:12:39.035 TRC Received RTSP request:
-PLAY rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
-CSeq: 7
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Session: e1028678a82c7e80
-Range: npt=0.000-
-
-
-21:12:39.035 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:12:39 GMT
-Session: e1028678a82c7e80
-RTP-Info: url=rtsp://127.0.0.1:8554/kopec/hd;seq=1;rtptime=0
-Range: npt=0.000-
-CSeq: 7
-
-21:12:39.035 INF Starting RTSP stream for client e1028678a82c7e80
-21:12:39.113 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:12:28.510836842Z t=+10.602s shutdown source=start error="failed to establish connection: camera client disconnected"
-21:12:39.113 ERR WebRTC error for camera kopec error="camera client disconnected"
-21:12:39.143 ERR Failed to start WebRTC bridge error="failed to establish connection: camera client disconnected"
-21:12:39.143 INF Stopping WebRTC bridge for camera: kopec
-21:12:39.143 TRC RTPForwarder stopped and all clients cleared
-21:12:39.143 INF WebRTC bridge stopped for camera: kopec
-21:12:39.143 INF Closing RTSP session e1028678a82c7e80: stream for camera kopec failed
-21:12:39.144 TRC Removed stream bf7c11807115bdfc93lktb-hd from server map
-21:12:49.546 INF New RTSP connection established, session=c2338962a6b7f9d1
-21:12:49.546 ERR Error parsing initial RTSP request error="failed to read request line: EOF"
-21:13:56.085 INF New RTSP connection established, session=2f534e477fc1e9d4
-
-21:13:56.087 TRC Received RTSP request:
-OPTIONS rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
-CSeq: 2
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-
-21:13:56.087 INF New RTSP connection for camera: kopec (bf7c11807115bdfc93lktb)
-21:13:56.087 INF Created new stream for camera: kopec
-
-21:13:56.087 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:13:56 GMT
-Public: OPTIONS, DESCRIBE, SETUP, PLAY, TEARDOWN
-CSeq: 2
-
-21:13:56.087 INF Starting stream for camera: kopec
-21:13:56.087 INF Starting WebRTC bridge for camera: kopec
-
-21:13:56.090 TRC Received RTSP request:
-DESCRIBE rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
-Accept: application/sdp
-CSeq: 3
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-
-
-21:13:56.091 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:13:56 GMT
-Cache-Control: no-cache
-CSeq: 3
-Content-Base: rtsp://127.0.0.1:8554/kopec/hd
-Content-Length: 497
-Content-Type: application/sdp
-v=0
-o=- 1796156036 1796156036 IN IP4 0.0.0.0
-s=Tuya Camera Stream
-c=IN IP4 0.0.0.0
-t=0 0
-a=control:*
-a=range:npt=0-
-m=video 0 RTP/AVP 96
-a=rtpmap:96 H264/90000
-a=fmtp:96 packetization-mode=1;profile-level-id=42001e
-a=control:rtsp://127.0.0.1:8554/kopec/hd/video
-a=recvonly
-m=audio 0 RTP/AVP 8
-a=rtpmap:8 PCMA/8000
-a=control:rtsp://127.0.0.1:8554/kopec/hd/audio
-a=recvonly
-m=audio 0 RTP/AVP 8
-a=rtpmap:8 PCMA/8000
-a=control:rtsp://127.0.0.1:8554/kopec/hd/backchannel
-a=sendonly
-
-
-21:13:56.092 TRC Received RTSP request:
-SETUP rtsp://127.0.0.1:8554/kopec/hd/video RTSP/1.0
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP;unicast;client_port=60722-60723
-CSeq: 4
-
-21:13:56.092 TRC Setup track - Video: true, Audio: false, Backchannel: false
-21:13:56.092 TRC Setup video track - Client RTP port: 60722, RTCP port: 60723
-21:13:56.092 TRC UDP setup - Track type: video=true audio=false backchannel=false, Video port: 60722, Audio port: 0, Server port: 0
-21:13:56.092 TRC Added UDP RTP client 2f534e477fc1e9d4 at 127.0.0.1 (video port:60722, audio port:0)
-21:13:56.092 TRC Client 2f534e477fc1e9d4 setup count: 1
-
-21:13:56.092 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:13:56 GMT
-CSeq: 4
-Transport: RTP/AVP;unicast;client_port=60722-60723
-Session: 2f534e477fc1e9d4;timeout=60
-
-
-21:13:56.093 TRC Received RTSP request:
-SETUP rtsp://127.0.0.1:8554/kopec/hd/audio RTSP/1.0
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP;unicast;client_port=35818-35819
-Session: 2f534e477fc1e9d4
-CSeq: 5
-
-21:13:56.093 TRC Setup track - Video: false, Audio: true, Backchannel: false
-21:13:56.093 TRC Setup audio track - Client RTP port: 35818, RTCP port: 35819
-21:13:56.093 TRC UDP setup - Track type: video=false audio=true backchannel=false, Video port: 60722, Audio port: 35818, Server port: 0
-21:13:56.093 TRC Added UDP RTP client 2f534e477fc1e9d4 at 127.0.0.1 (video port:60722, audio port:35818)
-21:13:56.093 TRC Client 2f534e477fc1e9d4 setup count: 2
-
-21:13:56.093 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:13:56 GMT
-CSeq: 5
-Transport: RTP/AVP;unicast;client_port=35818-35819
-Session: 2f534e477fc1e9d4;timeout=60
-
-
-21:13:56.093 TRC Received RTSP request:
-SETUP rtsp://127.0.0.1:8554/kopec/hd/backchannel RTSP/1.0
-CSeq: 6
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP;unicast;client_port=41512-41513
-Session: 2f534e477fc1e9d4
-
-21:13:56.093 TRC Setup track - Video: false, Audio: false, Backchannel: true
-21:13:56.093 TRC Setup UDP backchannel for client 2f534e477fc1e9d4 (client ports:41512-41513, server ports:57468-57469)
-21:13:56.093 TRC Setup backchannel track - Client RTP port: 41512, Server RTP port: 57468
-21:13:56.093 TRC UDP setup - Track type: video=false audio=false backchannel=true, Video port: 60722, Audio port: 35818, Server port: 57468
-21:13:56.093 TRC Client 2f534e477fc1e9d4 setup count: 3
-
-21:13:56.093 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:13:56 GMT
-CSeq: 6
-Transport: RTP/AVP;unicast;client_port=41512-41513;server_port=57468-57469
-Session: 2f534e477fc1e9d4;timeout=60
-
-
-21:13:56.094 TRC Received RTSP request:
-PLAY rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
-CSeq: 7
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Session: 2f534e477fc1e9d4
-Range: npt=0.000-
-
-
-21:13:56.094 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:13:56 GMT
-Range: npt=0.000-
-CSeq: 7
-Session: 2f534e477fc1e9d4
-RTP-Info: url=rtsp://127.0.0.1:8554/kopec/hd;seq=1;rtptime=0
-
-21:13:56.094 INF Starting RTSP stream for client 2f534e477fc1e9d4
-21:13:56.516 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:13:56.087620968Z t=+0.428s mqtt state=connected error=""
-21:13:56.516 TRC Connected to mqtt broker
-21:13:56.516 TRC Subscribing to topic: /av/u/EU1796156036325IJImwSVHOt73J94IGVpLqhUb4MtvCo
-21:13:56.544 TRC Subscribed
-21:13:56.656 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:13:56.087620968Z t=+0.569s ice_server url="stun:18.157.226.209:3478" ttl_raw=0 fetched_at=2026-12-01T20:13:56.656437052Z
-21:13:56.656 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:13:56.087620968Z t=+0.569s ice_server url="stun:[2a05:d014:afa:af10:9a8a:756e:9087:735e]:3478" ttl_raw=0 fetched_at=2026-12-01T20:13:56.656437052Z
-21:13:56.656 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:13:56.087620968Z t=+0.569s ice_server url="turn:54.36.115.246:3478" ttl_raw=36000 fetched_at=2026-12-01T20:13:56.656437052Z
-21:13:56.656 INF Stream settings - Resolution: hd, Type: 2, HEVC: false
-21:13:56.657 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:13:56.087620968Z t=+0.570s camera_wakeup mode=low_power
-21:13:56.689 TRC Sending WebRTC offer
-21:13:56.690 TRC Generated ICE candidate: candidate:1263905663 1 udp 2130706431 192.168.100.20 54532 typ host ufrag GSNNCiXQcVcFlWNG generation 0
-21:13:56.726 TRC Generated ICE candidate: candidate:2304069726 1 udp 2130706431 100.126.147.98 48678 typ host ufrag GSNNCiXQcVcFlWNG generation 0
-21:13:56.758 TRC Generated ICE candidate: candidate:323845327 1 udp 2130706431 fd7a:115c:a1e0::c334:9362 40896 typ host ufrag GSNNCiXQcVcFlWNG generation 0
-21:13:56.788 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 43328 typ srflx raddr 192.168.100.20 rport 43328 ufrag GSNNCiXQcVcFlWNG generation 0
-21:13:56.818 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 40086 typ srflx raddr 192.168.100.20 rport 40086 ufrag GSNNCiXQcVcFlWNG generation 0
-21:13:56.852 TRC Generated ICE candidate: candidate:2345111093 1 udp 1023 54.36.115.246 50124 typ relay raddr 192.168.100.20 rport 53898 ufrag GSNNCiXQcVcFlWNG generation 0
-
-21:14:06.603 TRC Received RTSP request:
-TEARDOWN rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
-Session: 2f534e477fc1e9d4
-CSeq: 8
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-
-
-21:14:06.604 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:14:06 GMT
-CSeq: 8
-Session: 2f534e477fc1e9d4
-
-21:14:06.604 INF Tearing down RTSP stream for client 2f534e477fc1e9d4
-21:14:06.604 TRC Removed RTP client 2f534e477fc1e9d4
-21:14:06.605 INF New RTSP connection established, session=c57950fd28bf0176
-
-21:14:06.605 TRC Received RTSP request:
-OPTIONS rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
-CSeq: 2
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-
-21:14:06.606 INF New RTSP connection for camera: kopec (bf7c11807115bdfc93lktb)
-21:14:06.606 TRC Reusing existing stream for camera: kopec
-
-21:14:06.606 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:14:06 GMT
-Public: OPTIONS, DESCRIBE, SETUP, PLAY, TEARDOWN
-CSeq: 2
-
-
-21:14:06.606 TRC Received RTSP request:
-DESCRIBE rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
-Accept: application/sdp
-CSeq: 3
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-
-
-21:14:06.606 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:14:06 GMT
-CSeq: 3
-Content-Base: rtsp://127.0.0.1:8554/kopec/hd
-Cache-Control: no-cache
-Content-Length: 497
-Content-Type: application/sdp
-v=0
-o=- 1796156046 1796156046 IN IP4 0.0.0.0
-s=Tuya Camera Stream
-c=IN IP4 0.0.0.0
-t=0 0
-a=control:*
-a=range:npt=0-
-m=video 0 RTP/AVP 96
-a=rtpmap:96 H264/90000
-a=fmtp:96 packetization-mode=1;profile-level-id=42001e
-a=control:rtsp://127.0.0.1:8554/kopec/hd/video
-a=recvonly
-m=audio 0 RTP/AVP 8
-a=rtpmap:8 PCMA/8000
-a=control:rtsp://127.0.0.1:8554/kopec/hd/audio
-a=recvonly
-m=audio 0 RTP/AVP 8
-a=rtpmap:8 PCMA/8000
-a=control:rtsp://127.0.0.1:8554/kopec/hd/backchannel
-a=sendonly
-
-
-21:14:06.607 TRC Received RTSP request:
-SETUP rtsp://127.0.0.1:8554/kopec/hd/video RTSP/1.0
-CSeq: 4
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP/TCP;unicast;interleaved=0-1
-
-21:14:06.607 TRC Setup track - Video: true, Audio: false, Backchannel: false
-21:14:06.607 TRC Setup video track - RTP channel: 0, RTCP channel: 1
-21:14:06.607 TRC Added TCP RTP client c57950fd28bf0176 (video channel:0, audio channel:2, back audio channel:4)
-21:14:06.607 TRC Client c57950fd28bf0176 setup count: 1
-
-21:14:06.607 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:14:06 GMT
-Session: c57950fd28bf0176;timeout=60
-CSeq: 4
-Transport: RTP/AVP/TCP;unicast;interleaved=0-1
-
-
-21:14:06.608 TRC Received RTSP request:
-SETUP rtsp://127.0.0.1:8554/kopec/hd/audio RTSP/1.0
-CSeq: 5
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP/TCP;unicast;interleaved=2-3
-Session: c57950fd28bf0176
-
-21:14:06.608 TRC Setup track - Video: false, Audio: true, Backchannel: false
-21:14:06.608 TRC Setup audio track - RTP channel: 2, RTCP channel: 3
-21:14:06.608 TRC TCP client c57950fd28bf0176 already exists, updating channels (video:0->0, audio:2->2, back:4->4)
-21:14:06.608 TRC Client c57950fd28bf0176 setup count: 2
-
-21:14:06.608 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:14:06 GMT
-CSeq: 5
-Transport: RTP/AVP/TCP;unicast;interleaved=2-3
-Session: c57950fd28bf0176;timeout=60
-
-
-21:14:06.609 TRC Received RTSP request:
-SETUP rtsp://127.0.0.1:8554/kopec/hd/backchannel RTSP/1.0
-CSeq: 6
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP/TCP;unicast;interleaved=4-5
-Session: c57950fd28bf0176
-
-21:14:06.609 TRC Setup track - Video: false, Audio: false, Backchannel: true
-21:14:06.609 TRC Setup backchannel track - RTP channel: 4, RTCP channel: 5
-21:14:06.609 TRC TCP client c57950fd28bf0176 already exists, updating channels (video:0->0, audio:2->2, back:4->4)
-21:14:06.609 TRC Client c57950fd28bf0176 setup count: 3
-
-21:14:06.609 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:14:06 GMT
-CSeq: 6
-Transport: RTP/AVP/TCP;unicast;interleaved=4-5
-Session: c57950fd28bf0176;timeout=60
-
-
-21:14:06.610 TRC Received RTSP request:
-PLAY rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
-CSeq: 7
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Session: c57950fd28bf0176
-Range: npt=0.000-
-
-
-21:14:06.610 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:14:06 GMT
-Range: npt=0.000-
-CSeq: 7
-Session: c57950fd28bf0176
-RTP-Info: url=rtsp://127.0.0.1:8554/kopec/hd;seq=1;rtptime=0
-
-21:14:06.610 INF Starting RTSP stream for client c57950fd28bf0176
-21:14:06.741 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:13:56.087620968Z t=+10.653s shutdown source=start error="failed to establish connection: camera client disconnected"
-21:14:06.741 ERR WebRTC error for camera kopec error="camera client disconnected"
-21:14:06.774 ERR Failed to start WebRTC bridge error="failed to establish connection: camera client disconnected"
-21:14:06.774 INF Stopping WebRTC bridge for camera: kopec
-21:14:06.774 TRC RTPForwarder stopped and all clients cleared
-21:14:06.774 INF WebRTC bridge stopped for camera: kopec
-21:14:06.774 TRC Removed stream bf7c11807115bdfc93lktb-hd from server map
-21:14:06.774 INF Closing RTSP session c57950fd28bf0176: stream for camera kopec failed
-21:14:17.120 INF New RTSP connection established, session=7208bd75785692d6
-21:14:17.120 ERR Error parsing initial RTSP request error="failed to read request line: EOF"
-21:14:22.974 INF New RTSP connection established, session=090c0fec96db5c5c
-
-21:14:22.974 TRC Received RTSP request:
-OPTIONS rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
-CSeq: 2
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-
-21:14:22.974 INF New RTSP connection for camera: kopec (bf7c11807115bdfc93lktb)
-21:14:22.974 INF Created new stream for camera: kopec
-
-21:14:22.974 TRC Sending RTSP response:
-21:14:22.974 INF Starting stream for camera: kopec
-21:14:22.975 INF Starting WebRTC bridge for camera: kopec
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:14:22 GMT
-Public: OPTIONS, DESCRIBE, SETUP, PLAY, TEARDOWN
-CSeq: 2
-
-
-21:14:22.976 TRC Received RTSP request:
-DESCRIBE rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
-CSeq: 3
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Accept: application/sdp
-
-
-21:14:22.976 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:14:22 GMT
-Content-Base: rtsp://127.0.0.1:8554/kopec/hd
-Cache-Control: no-cache
-CSeq: 3
-Content-Length: 497
-Content-Type: application/sdp
-v=0
-o=- 1796156062 1796156062 IN IP4 0.0.0.0
-s=Tuya Camera Stream
-c=IN IP4 0.0.0.0
-t=0 0
-a=control:*
-a=range:npt=0-
-m=video 0 RTP/AVP 96
-a=rtpmap:96 H264/90000
-a=fmtp:96 packetization-mode=1;profile-level-id=42001e
-a=control:rtsp://127.0.0.1:8554/kopec/hd/video
-a=recvonly
-m=audio 0 RTP/AVP 8
-a=rtpmap:8 PCMA/8000
-a=control:rtsp://127.0.0.1:8554/kopec/hd/audio
-a=recvonly
-m=audio 0 RTP/AVP 8
-a=rtpmap:8 PCMA/8000
-a=control:rtsp://127.0.0.1:8554/kopec/hd/backchannel
-a=sendonly
-
-
-21:14:22.976 TRC Received RTSP request:
-SETUP rtsp://127.0.0.1:8554/kopec/hd/video RTSP/1.0
-CSeq: 4
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP;unicast;client_port=36440-36441
-
-21:14:22.977 TRC Setup track - Video: true, Audio: false, Backchannel: false
-21:14:22.977 TRC Setup video track - Client RTP port: 36440, RTCP port: 36441
-21:14:22.977 TRC UDP setup - Track type: video=true audio=false backchannel=false, Video port: 36440, Audio port: 0, Server port: 0
-21:14:22.977 TRC Added UDP RTP client 090c0fec96db5c5c at 127.0.0.1 (video port:36440, audio port:0)
-21:14:22.977 TRC Client 090c0fec96db5c5c setup count: 1
-
-21:14:22.977 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:14:22 GMT
-Transport: RTP/AVP;unicast;client_port=36440-36441
-Session: 090c0fec96db5c5c;timeout=60
-CSeq: 4
-
-
-21:14:22.980 TRC Received RTSP request:
-SETUP rtsp://127.0.0.1:8554/kopec/hd/audio RTSP/1.0
-CSeq: 5
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP;unicast;client_port=38698-38699
-Session: 090c0fec96db5c5c
-
-21:14:22.980 TRC Setup track - Video: false, Audio: true, Backchannel: false
-21:14:22.980 TRC Setup audio track - Client RTP port: 38698, RTCP port: 38699
-21:14:22.980 TRC UDP setup - Track type: video=false audio=true backchannel=false, Video port: 36440, Audio port: 38698, Server port: 0
-21:14:22.980 TRC Added UDP RTP client 090c0fec96db5c5c at 127.0.0.1 (video port:36440, audio port:38698)
-21:14:22.980 TRC Client 090c0fec96db5c5c setup count: 2
-
-21:14:22.981 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:14:22 GMT
-CSeq: 5
-Transport: RTP/AVP;unicast;client_port=38698-38699
-Session: 090c0fec96db5c5c;timeout=60
-
-
-21:14:22.981 TRC Received RTSP request:
-SETUP rtsp://127.0.0.1:8554/kopec/hd/backchannel RTSP/1.0
-Session: 090c0fec96db5c5c
-CSeq: 6
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP;unicast;client_port=57048-57049
-
-21:14:22.981 TRC Setup track - Video: false, Audio: false, Backchannel: true
-21:14:22.982 TRC Setup UDP backchannel for client 090c0fec96db5c5c (client ports:57048-57049, server ports:38842-38843)
-21:14:22.983 TRC Setup backchannel track - Client RTP port: 57048, Server RTP port: 38842
-21:14:22.983 TRC UDP setup - Track type: video=false audio=false backchannel=true, Video port: 36440, Audio port: 38698, Server port: 38842
-21:14:22.983 TRC Client 090c0fec96db5c5c setup count: 3
-
-21:14:22.983 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:14:22 GMT
-CSeq: 6
-Transport: RTP/AVP;unicast;client_port=57048-57049;server_port=38842-38843
-Session: 090c0fec96db5c5c;timeout=60
-
-
-21:14:22.983 TRC Received RTSP request:
-PLAY rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
-Session: 090c0fec96db5c5c
-Range: npt=0.000-
-CSeq: 7
-User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-
-
-21:14:22.983 TRC Sending RTSP response:
-RTSP/1.0 200 OK
-Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:14:22 GMT
-RTP-Info: url=rtsp://127.0.0.1:8554/kopec/hd;seq=1;rtptime=0
-Range: npt=0.000-
-CSeq: 7
-Session: 090c0fec96db5c5c
-
-21:14:22.983 INF Starting RTSP stream for client 090c0fec96db5c5c
-21:14:23.261 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:14:22.974611172Z t=+0.287s mqtt state=connected error=""
-21:14:23.261 TRC Connected to mqtt broker
-21:14:23.261 TRC Subscribing to topic: /av/u/EU1796156063085lShN3N9NxNAECeNtsLkZlG3zcSq2CN
-21:14:23.291 TRC Subscribed
-21:14:23.387 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:14:22.974611172Z t=+0.412s ice_server url="stun:18.195.219.216:3478" ttl_raw=0 fetched_at=2026-12-01T20:14:23.38761494Z
-21:14:23.387 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:14:22.974611172Z t=+0.412s ice_server url="stun:[2a05:d014:afa:af11:a40c:1af:b9a:260c]:3478" ttl_raw=0 fetched_at=2026-12-01T20:14:23.38761494Z
-21:14:23.387 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:14:22.974611172Z t=+0.412s ice_server url="turn:51.89.4.93:3478" ttl_raw=36000 fetched_at=2026-12-01T20:14:23.38761494Z
-21:14:23.387 INF Stream settings - Resolution: hd, Type: 2, HEVC: false
-21:14:23.388 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:14:22.974611172Z t=+0.413s camera_wakeup mode=low_power
-21:14:23.423 TRC Sending WebRTC offer
-21:14:23.423 TRC Generated ICE candidate: candidate:1263905663 1 udp 2130706431 192.168.100.20 49739 typ host ufrag BUgmLtXSSWvkwtuc generation 0
-21:14:23.459 TRC Generated ICE candidate: candidate:2304069726 1 udp 2130706431 100.126.147.98 39694 typ host ufrag BUgmLtXSSWvkwtuc generation 0
-21:14:23.495 TRC Generated ICE candidate: candidate:323845327 1 udp 2130706431 fd7a:115c:a1e0::c334:9362 44021 typ host ufrag BUgmLtXSSWvkwtuc generation 0
-21:14:23.528 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 47557 typ srflx raddr 192.168.100.20 rport 47557 ufrag BUgmLtXSSWvkwtuc generation 0
-21:14:23.560 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 35988 typ srflx raddr 192.168.100.20 rport 35988 ufrag BUgmLtXSSWvkwtuc generation 0
-21:14:23.593 TRC Generated ICE candidate: candidate:3659157758 1 udp 1023 51.89.4.93 59716 typ relay raddr 192.168.100.20 rport 50911 ufrag BUgmLtXSSWvkwtuc generation 0
-21:14:23.936 TRC Received WebRTC answer
-21:14:23.936 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:14:22.974611172Z t=+0.961s ice_state=checking
-21:14:23.936 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:14:22.974611172Z t=+0.961s peer_state=connecting
-21:14:24.051 TRC Received ICE candidate: candidate:872310552 1 UDP 2130706431 192.168.5.101 38445 typ host
-21:14:24.051 TRC Adding ICE candidate: candidate:872310552 1 UDP 2130706431 192.168.5.101 38445 typ host
-21:14:24.165 TRC Received ICE candidate: candidate:1941323866 1 UDP 1694498815 85.237.234.132 5980 typ srflx
-21:14:24.165 TRC Adding ICE candidate: candidate:1941323866 1 UDP 1694498815 85.237.234.132 5980 typ srflx
-21:14:24.221 TRC Received ICE candidate: candidate:871704966 1 UDP 16777215 51.89.4.93 57645 typ relay
-21:14:24.221 TRC Adding ICE candidate: candidate:871704966 1 UDP 16777215 51.89.4.93 57645 typ relay
-21:14:24.667 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:14:22.974611172Z t=+1.692s ice_state=connected
-21:14:24.667 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:14:22.974611172Z t=+1.692s ice_pair local_type=host local_protocol=udp remote_type=relay remote_protocol=udp remote_address=51.89.4.93:57645
-21:14:25.174 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:14:22.974611172Z t=+2.199s peer_state=connected
-21:14:25.174 INF WebRTC connection established
-21:14:25.206 INF WebRTC bridge started successfully for camera: kopec
-21:14:25.310 TRC Received track: video/H264, PayloadType: 96
-21:14:25.310 TRC Received track: audio/PCMU, PayloadType: 0
-21:14:25.310 TRC Setup backchannel track
-21:14:25.310 TRC Starting video track handler
-21:14:25.310 TRC Starting audio track handler
-21:14:25.310 TRC Successfully sent first audio packet to UDP client 090c0fec96db5c5c on port 38698
-21:14:26.333 WRN RTP video: skipping missing video RTP packets after reorder limit
-21:14:26.333 TRC Successfully sent first video RTP packet to UDP client 090c0fec96db5c5c on port 36440 (PT 96->96, SSRC 1293746263, sequence 16331, timestamp 2643660, 49 bytes)
-
-21:14:29.785 TRC Received RTSP request:
+21:35:01.170 INF Starting RTSP stream for client 361672a8ce2c119a
+21:35:01.566 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+0.399s mqtt state=connected error=""
+21:35:01.566 TRC Connected to mqtt broker
+21:35:01.566 TRC Subscribing to topic: /av/u/EU1796157301380ZGr6RhDgCEdzrwaP8UGCCAz5AqmSRN
+21:35:01.593 TRC Subscribed
+21:35:01.718 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+0.552s ice_server url="stun:63.184.216.23:3478" ttl_raw=0 fetched_at=2026-12-01T20:35:01.718448579Z
+21:35:01.718 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+0.552s ice_server url="stun:[2a05:d014:afa:af11:b37d:b5e0:ec4:e37a]:3478" ttl_raw=0 fetched_at=2026-12-01T20:35:01.718448579Z
+21:35:01.718 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+0.552s ice_server url="turn:162.19.181.253:3478" ttl_raw=36000 fetched_at=2026-12-01T20:35:01.718448579Z
+21:35:01.718 INF Stream settings - Resolution: hd, Type: 2, HEVC: false, LowPower: 1
+21:35:01.719 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+0.553s camera_wakeup mode=low_power
+21:35:01.752 TRC Sending WebRTC offer
+21:35:01.752 TRC Generated ICE candidate: candidate:1263905663 1 udp 2130706431 192.168.100.20 60012 typ host ufrag YnEGwemVkeKcHHrr generation 0
+21:35:01.795 TRC Generated ICE candidate: candidate:2304069726 1 udp 2130706431 100.126.147.98 42765 typ host ufrag YnEGwemVkeKcHHrr generation 0
+21:35:01.825 TRC Generated ICE candidate: candidate:323845327 1 udp 2130706431 fd7a:115c:a1e0::c334:9362 51754 typ host ufrag YnEGwemVkeKcHHrr generation 0
+21:35:01.855 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 49914 typ srflx raddr 192.168.100.20 rport 49914 ufrag YnEGwemVkeKcHHrr generation 0
+21:35:01.884 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 52369 typ srflx raddr 192.168.100.20 rport 52369 ufrag YnEGwemVkeKcHHrr generation 0
+21:35:01.920 TRC Generated ICE candidate: candidate:2847760080 1 udp 1023 162.19.181.253 52424 typ relay raddr 192.168.100.20 rport 33175 ufrag YnEGwemVkeKcHHrr generation 0
+21:35:07.821 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+6.654s camera_wakeup mode=low_power retry=2
+
+21:35:11.705 TRC Received RTSP request:
 TEARDOWN rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
 CSeq: 8
 User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Session: 090c0fec96db5c5c
+Session: 361672a8ce2c119a
 
 
-21:14:29.785 TRC Sending RTSP response:
+21:35:11.705 TRC Sending RTSP response:
 RTSP/1.0 200 OK
 Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:14:29 GMT
+Date: Tue, 01 Dec 2026 20:35:11 GMT
+Session: 361672a8ce2c119a
 CSeq: 8
-Session: 090c0fec96db5c5c
 
-21:14:29.786 INF Tearing down RTSP stream for client 090c0fec96db5c5c
-21:14:29.786 TRC Removed RTP client 090c0fec96db5c5c
-21:14:29.786 TRC Scheduling shutdown for camera kopec in 5s
-21:14:34.787 INF Executing delayed shutdown for camera kopec
-21:14:34.787 INF Stopping stream for camera: kopec
-21:14:34.787 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:14:22.974611172Z t=+11.812s shutdown source=rtsp_no_clients error=""
-21:14:34.787 INF Stopping WebRTC bridge for camera: kopec
-21:14:34.821 TRC RTPForwarder stopped and all clients cleared
-21:14:34.821 INF WebRTC bridge stopped for camera: kopec
-21:14:34.821 TRC Removed stream bf7c11807115bdfc93lktb-hd from server map
-21:19:50.869 INF New RTSP connection established, session=c9eaad77304b2a3d
+21:35:11.705 INF Tearing down RTSP stream for client 361672a8ce2c119a
+21:35:11.705 TRC Removed RTP client 361672a8ce2c119a
+21:35:11.706 INF New RTSP connection established, session=0e25e494503997a9
 
-21:19:50.869 TRC Received RTSP request:
+21:35:11.706 TRC Received RTSP request:
+OPTIONS rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
+CSeq: 2
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+
+21:35:11.707 INF New RTSP connection for camera: kopec (bf7c11807115bdfc93lktb)
+21:35:11.707 TRC Reusing existing stream for camera: kopec
+
+21:35:11.707 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:35:11 GMT
+Public: OPTIONS, DESCRIBE, SETUP, PLAY, TEARDOWN
+CSeq: 2
+
+
+21:35:11.707 TRC Received RTSP request:
+DESCRIBE rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Accept: application/sdp
+CSeq: 3
+
+
+21:35:11.707 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:35:11 GMT
+Content-Base: rtsp://127.0.0.1:8554/kopec/hd
+Cache-Control: no-cache
+CSeq: 3
+Content-Length: 497
+Content-Type: application/sdp
+v=0
+o=- 1796157311 1796157311 IN IP4 0.0.0.0
+s=Tuya Camera Stream
+c=IN IP4 0.0.0.0
+t=0 0
+a=control:*
+a=range:npt=0-
+m=video 0 RTP/AVP 96
+a=rtpmap:96 H264/90000
+a=fmtp:96 packetization-mode=1;profile-level-id=42001e
+a=control:rtsp://127.0.0.1:8554/kopec/hd/video
+a=recvonly
+m=audio 0 RTP/AVP 8
+a=rtpmap:8 PCMA/8000
+a=control:rtsp://127.0.0.1:8554/kopec/hd/audio
+a=recvonly
+m=audio 0 RTP/AVP 8
+a=rtpmap:8 PCMA/8000
+a=control:rtsp://127.0.0.1:8554/kopec/hd/backchannel
+a=sendonly
+
+
+21:35:11.707 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/kopec/hd/video RTSP/1.0
+CSeq: 4
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP/TCP;unicast;interleaved=0-1
+
+21:35:11.707 TRC Setup track - Video: true, Audio: false, Backchannel: false
+21:35:11.708 TRC Setup video track - RTP channel: 0, RTCP channel: 1
+21:35:11.708 TRC Added TCP RTP client 0e25e494503997a9 (video channel:0, audio channel:2, back audio channel:4)
+21:35:11.708 TRC Client 0e25e494503997a9 setup count: 1
+
+21:35:11.708 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:35:11 GMT
+Transport: RTP/AVP/TCP;unicast;interleaved=0-1
+Session: 0e25e494503997a9;timeout=60
+CSeq: 4
+
+
+21:35:11.709 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/kopec/hd/audio RTSP/1.0
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP/TCP;unicast;interleaved=2-3
+Session: 0e25e494503997a9
+CSeq: 5
+
+21:35:11.709 TRC Setup track - Video: false, Audio: true, Backchannel: false
+21:35:11.709 TRC Setup audio track - RTP channel: 2, RTCP channel: 3
+21:35:11.709 TRC TCP client 0e25e494503997a9 already exists, updating channels (video:0->0, audio:2->2, back:4->4)
+21:35:11.709 TRC Client 0e25e494503997a9 setup count: 2
+
+21:35:11.709 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:35:11 GMT
+Session: 0e25e494503997a9;timeout=60
+CSeq: 5
+Transport: RTP/AVP/TCP;unicast;interleaved=2-3
+
+
+21:35:11.710 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/kopec/hd/backchannel RTSP/1.0
+CSeq: 6
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP/TCP;unicast;interleaved=4-5
+Session: 0e25e494503997a9
+
+21:35:11.710 TRC Setup track - Video: false, Audio: false, Backchannel: true
+21:35:11.710 TRC Setup backchannel track - RTP channel: 4, RTCP channel: 5
+21:35:11.710 TRC TCP client 0e25e494503997a9 already exists, updating channels (video:0->0, audio:2->2, back:4->4)
+21:35:11.710 TRC Client 0e25e494503997a9 setup count: 3
+
+21:35:11.710 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:35:11 GMT
+CSeq: 6
+Transport: RTP/AVP/TCP;unicast;interleaved=4-5
+Session: 0e25e494503997a9;timeout=60
+
+
+21:35:11.711 TRC Received RTSP request:
+PLAY rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
+CSeq: 7
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Session: 0e25e494503997a9
+Range: npt=0.000-
+
+
+21:35:11.711 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:35:11 GMT
+Range: npt=0.000-
+CSeq: 7
+Session: 0e25e494503997a9
+RTP-Info: url=rtsp://127.0.0.1:8554/kopec/hd;seq=1;rtptime=0
+
+21:35:11.711 INF Starting RTSP stream for client 0e25e494503997a9
+21:35:11.901 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+10.735s low_power_startup_retry attempt=2 error="failed to establish connection: camera client disconnected"
+21:35:13.869 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+12.703s mqtt state=connected error=""
+21:35:13.869 TRC Connected to mqtt broker
+21:35:13.869 TRC Subscribing to topic: /av/u/EU1796157313668lORSXFS0DKDgxauu5PbRqVaeibnIeP
+21:35:13.898 TRC Subscribed
+21:35:14.004 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+12.838s ice_server url="stun:18.159.42.163:3478" ttl_raw=0 fetched_at=2026-12-01T20:35:14.004521064Z
+21:35:14.004 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+12.838s ice_server url="stun:[2a05:d014:afa:af11:1052:4ffc:5ec:173b]:3478" ttl_raw=0 fetched_at=2026-12-01T20:35:14.004521064Z
+21:35:14.004 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+12.838s ice_server url="turn:162.19.181.253:3478" ttl_raw=36000 fetched_at=2026-12-01T20:35:14.004521064Z
+21:35:14.004 INF Stream settings - Resolution: hd, Type: 2, HEVC: false, LowPower: 1
+21:35:14.006 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+12.839s camera_wakeup mode=low_power
+21:35:14.038 TRC Sending WebRTC offer
+21:35:14.039 TRC Generated ICE candidate: candidate:1263905663 1 udp 2130706431 192.168.100.20 50997 typ host ufrag LUHpxvDSFiBbQaYQ generation 0
+21:35:14.078 TRC Generated ICE candidate: candidate:2304069726 1 udp 2130706431 100.126.147.98 39258 typ host ufrag LUHpxvDSFiBbQaYQ generation 0
+21:35:14.108 TRC Generated ICE candidate: candidate:323845327 1 udp 2130706431 fd7a:115c:a1e0::c334:9362 37678 typ host ufrag LUHpxvDSFiBbQaYQ generation 0
+21:35:14.140 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 39593 typ srflx raddr 192.168.100.20 rport 39593 ufrag LUHpxvDSFiBbQaYQ generation 0
+21:35:14.172 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 50084 typ srflx raddr 192.168.100.20 rport 50084 ufrag LUHpxvDSFiBbQaYQ generation 0
+21:35:14.204 TRC Generated ICE candidate: candidate:2847760080 1 udp 1023 162.19.181.253 51397 typ relay raddr 192.168.100.20 rport 57738 ufrag LUHpxvDSFiBbQaYQ generation 0
+21:35:14.236 TRC Received WebRTC answer
+21:35:14.236 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+13.070s ice_state=checking
+21:35:14.236 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+13.070s peer_state=connecting
+21:35:14.338 TRC Received ICE candidate: candidate:954409654 1 UDP 2130706431 192.168.5.101 35562 typ host
+21:35:14.338 TRC Adding ICE candidate: candidate:954409654 1 UDP 2130706431 192.168.5.101 35562 typ host
+21:35:14.465 TRC Received ICE candidate: candidate:1720348780 1 UDP 16777215 162.19.181.253 62390 typ relay
+21:35:14.465 TRC Adding ICE candidate: candidate:1720348780 1 UDP 16777215 162.19.181.253 62390 typ relay
+21:35:14.468 TRC Received ICE candidate: 
+21:35:14.470 TRC Received ICE candidate: candidate:1855863071 1 UDP 1694498815 85.237.234.132 7067 typ srflx
+21:35:14.470 TRC Adding ICE candidate: candidate:1855863071 1 UDP 1694498815 85.237.234.132 7067 typ srflx
+21:35:14.891 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+13.725s ice_pair local_type=host local_protocol=udp remote_type=relay remote_protocol=udp remote_address=162.19.181.253:62390
+21:35:14.891 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+13.725s ice_state=connected
+21:35:15.384 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+14.217s peer_state=connected
+21:35:15.384 INF WebRTC connection established
+21:35:15.414 INF WebRTC bridge started successfully for camera: kopec
+21:35:15.496 TRC Received track: audio/PCMU, PayloadType: 0
+21:35:15.496 TRC Setup backchannel track
+21:35:15.496 TRC Starting audio track handler
+21:35:15.496 TRC Successfully sent first audio packet to TCP client 0e25e494503997a9 on channel 2
+21:35:15.497 TRC Received track: video/H264, PayloadType: 96
+21:35:15.497 TRC Starting video track handler
+21:35:16.016 TRC Successfully sent first video RTP packet to TCP client 0e25e494503997a9 on channel 0 (PT 96->96, SSRC 741411974, sequence 21954, timestamp 1012230, 48 bytes)
+
+21:35:19.414 TRC Received RTSP request:
+TEARDOWN rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
+CSeq: 8
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Session: 0e25e494503997a9
+
+
+21:35:19.414 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:35:19 GMT
+Session: 0e25e494503997a9
+CSeq: 8
+
+21:35:19.414 INF Tearing down RTSP stream for client 0e25e494503997a9
+21:35:19.414 TRC Removed RTP client 0e25e494503997a9
+21:35:19.414 TRC Scheduling shutdown for camera kopec in 5s
+21:35:24.415 INF Executing delayed shutdown for camera kopec
+21:35:24.415 INF Stopping stream for camera: kopec
+21:35:24.415 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:35:01.166163007Z t=+23.249s shutdown source=rtsp_no_clients error=""
+21:35:24.415 INF Stopping WebRTC bridge for camera: kopec
+21:35:24.446 TRC RTPForwarder stopped and all clients cleared
+21:35:24.446 INF WebRTC bridge stopped for camera: kopec
+21:35:24.446 TRC Removed stream bf7c11807115bdfc93lktb-hd from server map
+21:35:44.761 INF New RTSP connection established, session=3d94eeb846847776
+
+21:35:44.761 TRC Received RTSP request:
+OPTIONS rtsp://127.0.0.1:8554/dvor/hd RTSP/1.0
+CSeq: 2
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+
+21:35:44.762 INF New RTSP connection for camera: dvor (bf23c5bbf9105e71f1a7na)
+21:35:44.762 INF Created new stream for camera: dvor
+
+21:35:44.762 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:35:44 GMT
+Public: OPTIONS, DESCRIBE, SETUP, PLAY, TEARDOWN
+CSeq: 2
+
+21:35:44.762 INF Starting stream for camera: dvor
+21:35:44.762 INF Starting WebRTC bridge for camera: dvor
+
+21:35:44.764 TRC Received RTSP request:
+DESCRIBE rtsp://127.0.0.1:8554/dvor/hd RTSP/1.0
+Accept: application/sdp
+CSeq: 3
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+
+
+21:35:44.764 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:35:44 GMT
+Cache-Control: no-cache
+CSeq: 3
+Content-Base: rtsp://127.0.0.1:8554/dvor/hd
+Content-Length: 462
+Content-Type: application/sdp
+v=0
+o=- 1796157344 1796157344 IN IP4 0.0.0.0
+s=Tuya Camera Stream
+c=IN IP4 0.0.0.0
+t=0 0
+a=control:*
+a=range:npt=0-
+m=video 0 RTP/AVP 96
+a=rtpmap:96 H265/90000
+a=fmtp:96 profile-id=1
+a=control:rtsp://127.0.0.1:8554/dvor/hd/video
+a=recvonly
+m=audio 0 RTP/AVP 8
+a=rtpmap:8 PCMA/8000
+a=control:rtsp://127.0.0.1:8554/dvor/hd/audio
+a=recvonly
+m=audio 0 RTP/AVP 8
+a=rtpmap:8 PCMA/8000
+a=control:rtsp://127.0.0.1:8554/dvor/hd/backchannel
+a=sendonly
+
+
+21:35:44.765 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/dvor/hd/video RTSP/1.0
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP;unicast;client_port=39434-39435
+CSeq: 4
+
+21:35:44.766 TRC Setup track - Video: true, Audio: false, Backchannel: false
+21:35:44.766 TRC Setup video track - Client RTP port: 39434, RTCP port: 39435
+21:35:44.766 TRC UDP setup - Track type: video=true audio=false backchannel=false, Video port: 39434, Audio port: 0, Server port: 0
+21:35:44.766 TRC Added UDP RTP client 3d94eeb846847776 at 127.0.0.1 (video port:39434, audio port:0)
+21:35:44.766 TRC Client 3d94eeb846847776 setup count: 1
+
+21:35:44.766 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:35:44 GMT
+Session: 3d94eeb846847776;timeout=60
+CSeq: 4
+Transport: RTP/AVP;unicast;client_port=39434-39435
+
+
+21:35:44.766 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/dvor/hd/audio RTSP/1.0
+Session: 3d94eeb846847776
+CSeq: 5
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP;unicast;client_port=46978-46979
+
+21:35:44.767 TRC Setup track - Video: false, Audio: true, Backchannel: false
+21:35:44.767 TRC Setup audio track - Client RTP port: 46978, RTCP port: 46979
+21:35:44.767 TRC UDP setup - Track type: video=false audio=true backchannel=false, Video port: 39434, Audio port: 46978, Server port: 0
+21:35:44.767 TRC Added UDP RTP client 3d94eeb846847776 at 127.0.0.1 (video port:39434, audio port:46978)
+21:35:44.767 TRC Client 3d94eeb846847776 setup count: 2
+
+21:35:44.767 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:35:44 GMT
+CSeq: 5
+Transport: RTP/AVP;unicast;client_port=46978-46979
+Session: 3d94eeb846847776;timeout=60
+
+
+21:35:44.768 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/dvor/hd/backchannel RTSP/1.0
+CSeq: 6
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP;unicast;client_port=40900-40901
+Session: 3d94eeb846847776
+
+21:35:44.768 TRC Setup track - Video: false, Audio: false, Backchannel: true
+21:35:44.768 TRC Setup UDP backchannel for client 3d94eeb846847776 (client ports:40900-40901, server ports:41966-41967)
+21:35:44.768 TRC Setup backchannel track - Client RTP port: 40900, Server RTP port: 41966
+21:35:44.768 TRC UDP setup - Track type: video=false audio=false backchannel=true, Video port: 39434, Audio port: 46978, Server port: 41966
+21:35:44.768 TRC Client 3d94eeb846847776 setup count: 3
+
+21:35:44.768 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:35:44 GMT
+CSeq: 6
+Transport: RTP/AVP;unicast;client_port=40900-40901;server_port=41966-41967
+Session: 3d94eeb846847776;timeout=60
+
+
+21:35:44.770 TRC Received RTSP request:
+PLAY rtsp://127.0.0.1:8554/dvor/hd RTSP/1.0
+Range: npt=0.000-
+CSeq: 7
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Session: 3d94eeb846847776
+
+
+21:35:44.770 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:35:44 GMT
+RTP-Info: url=rtsp://127.0.0.1:8554/dvor/hd;seq=1;rtptime=0
+Range: npt=0.000-
+CSeq: 7
+Session: 3d94eeb846847776
+
+21:35:44.770 INF Starting RTSP stream for client 3d94eeb846847776
+21:35:45.022 INF stream_diag camera="dvor" resolution="hd" stream_id=2026-12-01T20:35:44.762378766Z t=+0.260s mqtt state=connected error=""
+21:35:45.022 TRC Connected to mqtt broker
+21:35:45.022 TRC Subscribing to topic: /av/u/EU1796157344864jvkm0PTIxB6b3b0itMAf6dvJc3w2vw
+21:35:45.050 TRC Subscribed
+21:35:45.154 INF stream_diag camera="dvor" resolution="hd" stream_id=2026-12-01T20:35:44.762378766Z t=+0.392s ice_server url="stun:18.159.42.163:3478" ttl_raw=0 fetched_at=2026-12-01T20:35:45.154245184Z
+21:35:45.154 INF stream_diag camera="dvor" resolution="hd" stream_id=2026-12-01T20:35:44.762378766Z t=+0.392s ice_server url="stun:[2a05:d014:afa:af11:1052:4ffc:5ec:173b]:3478" ttl_raw=0 fetched_at=2026-12-01T20:35:45.154245184Z
+21:35:45.154 INF stream_diag camera="dvor" resolution="hd" stream_id=2026-12-01T20:35:44.762378766Z t=+0.392s ice_server url="turn:63.185.59.159:3478" ttl_raw=36000 fetched_at=2026-12-01T20:35:45.154245184Z
+21:35:45.154 INF stream_diag camera="dvor" resolution="hd" stream_id=2026-12-01T20:35:44.762378766Z t=+0.392s ice_server url="turn:[2a05:d014:afa:af10:b67f:fd17:3ced:761f]:3478" ttl_raw=36000 fetched_at=2026-12-01T20:35:45.154245184Z
+21:35:45.154 INF Stream settings - Resolution: hd, Type: 2, HEVC: true, LowPower: 1
+21:35:45.155 INF stream_diag camera="dvor" resolution="hd" stream_id=2026-12-01T20:35:44.762378766Z t=+0.393s camera_wakeup mode=low_power
+21:35:45.189 TRC Sending WebRTC offer
+21:35:45.189 TRC Generated ICE candidate: candidate:1263905663 1 udp 2130706431 192.168.100.20 45853 typ host ufrag wnyckUtiRdUvKhdu generation 0
+21:35:45.224 TRC Generated ICE candidate: candidate:2304069726 1 udp 2130706431 100.126.147.98 49178 typ host ufrag wnyckUtiRdUvKhdu generation 0
+21:35:45.256 TRC Generated ICE candidate: candidate:323845327 1 udp 2130706431 fd7a:115c:a1e0::c334:9362 40697 typ host ufrag wnyckUtiRdUvKhdu generation 0
+21:35:45.259 TRC Received WebRTC answer
+21:35:45.260 INF stream_diag camera="dvor" resolution="hd" stream_id=2026-12-01T20:35:44.762378766Z t=+0.498s ice_state=checking
+21:35:45.260 INF stream_diag camera="dvor" resolution="hd" stream_id=2026-12-01T20:35:44.762378766Z t=+0.498s peer_state=connecting
+21:35:45.287 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 41006 typ srflx raddr 192.168.100.20 rport 41006 ufrag wnyckUtiRdUvKhdu generation 0
+21:35:45.319 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 38616 typ srflx raddr 192.168.100.20 rport 38616 ufrag wnyckUtiRdUvKhdu generation 0
+21:35:45.353 TRC Generated ICE candidate: candidate:3918762401 1 udp 1023 63.185.59.159 50599 typ relay raddr 192.168.100.20 rport 50357 ufrag wnyckUtiRdUvKhdu generation 0
+21:35:45.511 INF stream_diag camera="dvor" resolution="hd" stream_id=2026-12-01T20:35:44.762378766Z t=+0.749s ice_state=connected
+21:35:45.511 INF stream_diag camera="dvor" resolution="hd" stream_id=2026-12-01T20:35:44.762378766Z t=+0.749s ice_pair local_type=host local_protocol=udp remote_type=host remote_protocol=udp remote_address=3.79.72.147:60223
+21:35:45.536 INF stream_diag camera="dvor" resolution="hd" stream_id=2026-12-01T20:35:44.762378766Z t=+0.774s peer_state=connected
+21:35:45.537 INF WebRTC connection established
+21:35:45.610 INF stream_diag camera="dvor" resolution="hd" stream_id=2026-12-01T20:35:44.762378766Z t=+0.848s data_channel state=open
+21:35:51.250 INF stream_diag camera="dvor" resolution="hd" stream_id=2026-12-01T20:35:44.762378766Z t=+6.488s camera_wakeup mode=low_power retry=2
+21:35:52.988 INF WebRTC bridge started successfully for camera: dvor
+21:35:53.012 TRC Successfully sent first audio packet to UDP client 3d94eeb846847776 on port 46978
+21:35:53.666 TRC Successfully sent first video RTP packet to UDP client 3d94eeb846847776 on port 39434 (PT 95->96, SSRC 0, sequence 51753, timestamp 1000027917, 36 bytes)
+
+21:35:58.617 TRC Received RTSP request:
+TEARDOWN rtsp://127.0.0.1:8554/dvor/hd RTSP/1.0
+CSeq: 8
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Session: 3d94eeb846847776
+
+
+21:35:58.617 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:35:58 GMT
+CSeq: 8
+Session: 3d94eeb846847776
+
+21:35:58.617 INF Tearing down RTSP stream for client 3d94eeb846847776
+21:35:58.617 TRC Removed RTP client 3d94eeb846847776
+21:35:58.617 TRC Scheduling shutdown for camera dvor in 5s
+21:36:03.618 INF Executing delayed shutdown for camera dvor
+21:36:03.618 INF Stopping stream for camera: dvor
+21:36:03.618 INF stream_diag camera="dvor" resolution="hd" stream_id=2026-12-01T20:35:44.762378766Z t=+18.856s shutdown source=rtsp_no_clients error=""
+21:36:03.618 INF Stopping WebRTC bridge for camera: dvor
+21:36:03.650 TRC RTPForwarder stopped and all clients cleared
+21:36:03.650 INF WebRTC bridge stopped for camera: dvor
+21:36:03.650 TRC Removed stream bf23c5bbf9105e71f1a7na-hd from server map
+21:36:13.084 INF New RTSP connection established, session=edadb8c8b94f9d93
+
+21:36:13.084 TRC Received RTSP request:
 OPTIONS rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
 CSeq: 2
 User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
 
-21:19:50.869 INF New RTSP connection for camera: domcek (bf3b95cfacbfff9e9dvaw8)
-21:19:50.869 INF Created new stream for camera: domcek
+21:36:13.084 INF New RTSP connection for camera: domcek (bf3b95cfacbfff9e9dvaw8)
+21:36:13.084 INF Created new stream for camera: domcek
 
-21:19:50.869 TRC Sending RTSP response:
+21:36:13.084 TRC Sending RTSP response:
 RTSP/1.0 200 OK
 Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:19:50 GMT
-CSeq: 2
+Date: Tue, 01 Dec 2026 20:36:13 GMT
 Public: OPTIONS, DESCRIBE, SETUP, PLAY, TEARDOWN
+CSeq: 2
 
-21:19:50.870 INF Starting stream for camera: domcek
-21:19:50.870 INF Starting WebRTC bridge for camera: domcek
+21:36:13.084 INF Starting stream for camera: domcek
+21:36:13.085 INF Starting WebRTC bridge for camera: domcek
 
-21:19:50.872 TRC Received RTSP request:
+21:36:13.085 TRC Received RTSP request:
 DESCRIBE rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
+Accept: application/sdp
 CSeq: 3
 User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Accept: application/sdp
 
 
-21:19:50.872 TRC Sending RTSP response:
+21:36:13.085 TRC Sending RTSP response:
 RTSP/1.0 200 OK
 Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:19:50 GMT
+Date: Tue, 01 Dec 2026 20:36:13 GMT
 Cache-Control: no-cache
 CSeq: 3
 Content-Base: rtsp://127.0.0.1:8554/domcek/hd
 Content-Length: 468
 Content-Type: application/sdp
 v=0
-o=- 1796156390 1796156390 IN IP4 0.0.0.0
+o=- 1796157373 1796157373 IN IP4 0.0.0.0
 s=Tuya Camera Stream
 c=IN IP4 0.0.0.0
 t=0 0
@@ -920,138 +646,996 @@ a=control:rtsp://127.0.0.1:8554/domcek/hd/backchannel
 a=sendonly
 
 
-21:19:50.874 TRC Received RTSP request:
+21:36:13.086 TRC Received RTSP request:
 SETUP rtsp://127.0.0.1:8554/domcek/hd/video RTSP/1.0
 CSeq: 4
 User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP;unicast;client_port=37324-37325
+Transport: RTP/AVP;unicast;client_port=50890-50891
 
-21:19:50.874 TRC Setup track - Video: true, Audio: false, Backchannel: false
-21:19:50.874 TRC Setup video track - Client RTP port: 37324, RTCP port: 37325
-21:19:50.874 TRC UDP setup - Track type: video=true audio=false backchannel=false, Video port: 37324, Audio port: 0, Server port: 0
-21:19:50.874 TRC Added UDP RTP client c9eaad77304b2a3d at 127.0.0.1 (video port:37324, audio port:0)
-21:19:50.874 TRC Client c9eaad77304b2a3d setup count: 1
+21:36:13.086 TRC Setup track - Video: true, Audio: false, Backchannel: false
+21:36:13.086 TRC Setup video track - Client RTP port: 50890, RTCP port: 50891
+21:36:13.086 TRC UDP setup - Track type: video=true audio=false backchannel=false, Video port: 50890, Audio port: 0, Server port: 0
+21:36:13.086 TRC Added UDP RTP client edadb8c8b94f9d93 at 127.0.0.1 (video port:50890, audio port:0)
+21:36:13.086 TRC Client edadb8c8b94f9d93 setup count: 1
 
-21:19:50.874 TRC Sending RTSP response:
+21:36:13.086 TRC Sending RTSP response:
 RTSP/1.0 200 OK
 Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:19:50 GMT
-Session: c9eaad77304b2a3d;timeout=60
+Date: Tue, 01 Dec 2026 20:36:13 GMT
 CSeq: 4
-Transport: RTP/AVP;unicast;client_port=37324-37325
+Transport: RTP/AVP;unicast;client_port=50890-50891
+Session: edadb8c8b94f9d93;timeout=60
 
 
-21:19:50.875 TRC Received RTSP request:
+21:36:13.087 TRC Received RTSP request:
 SETUP rtsp://127.0.0.1:8554/domcek/hd/audio RTSP/1.0
 CSeq: 5
 User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP;unicast;client_port=57502-57503
-Session: c9eaad77304b2a3d
+Transport: RTP/AVP;unicast;client_port=42488-42489
+Session: edadb8c8b94f9d93
 
-21:19:50.875 TRC Setup track - Video: false, Audio: true, Backchannel: false
-21:19:50.876 TRC Setup audio track - Client RTP port: 57502, RTCP port: 57503
-21:19:50.876 TRC UDP setup - Track type: video=false audio=true backchannel=false, Video port: 37324, Audio port: 57502, Server port: 0
-21:19:50.876 TRC Added UDP RTP client c9eaad77304b2a3d at 127.0.0.1 (video port:37324, audio port:57502)
-21:19:50.876 TRC Client c9eaad77304b2a3d setup count: 2
+21:36:13.087 TRC Setup track - Video: false, Audio: true, Backchannel: false
+21:36:13.087 TRC Setup audio track - Client RTP port: 42488, RTCP port: 42489
+21:36:13.087 TRC UDP setup - Track type: video=false audio=true backchannel=false, Video port: 50890, Audio port: 42488, Server port: 0
+21:36:13.087 TRC Added UDP RTP client edadb8c8b94f9d93 at 127.0.0.1 (video port:50890, audio port:42488)
+21:36:13.087 TRC Client edadb8c8b94f9d93 setup count: 2
 
-21:19:50.876 TRC Sending RTSP response:
+21:36:13.087 TRC Sending RTSP response:
 RTSP/1.0 200 OK
 Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:19:50 GMT
-Session: c9eaad77304b2a3d;timeout=60
+Date: Tue, 01 Dec 2026 20:36:13 GMT
 CSeq: 5
-Transport: RTP/AVP;unicast;client_port=57502-57503
+Transport: RTP/AVP;unicast;client_port=42488-42489
+Session: edadb8c8b94f9d93;timeout=60
 
 
-21:19:50.877 TRC Received RTSP request:
+21:36:13.087 TRC Received RTSP request:
 SETUP rtsp://127.0.0.1:8554/domcek/hd/backchannel RTSP/1.0
+Session: edadb8c8b94f9d93
 CSeq: 6
 User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Transport: RTP/AVP;unicast;client_port=48292-48293
-Session: c9eaad77304b2a3d
+Transport: RTP/AVP;unicast;client_port=48548-48549
 
-21:19:50.877 TRC Setup track - Video: false, Audio: false, Backchannel: true
-21:19:50.877 TRC Setup UDP backchannel for client c9eaad77304b2a3d (client ports:48292-48293, server ports:51634-51635)
-21:19:50.877 TRC Setup backchannel track - Client RTP port: 48292, Server RTP port: 51634
-21:19:50.877 TRC UDP setup - Track type: video=false audio=false backchannel=true, Video port: 37324, Audio port: 57502, Server port: 51634
-21:19:50.877 TRC Client c9eaad77304b2a3d setup count: 3
+21:36:13.087 TRC Setup track - Video: false, Audio: false, Backchannel: true
+21:36:13.088 TRC Setup UDP backchannel for client edadb8c8b94f9d93 (client ports:48548-48549, server ports:37648-37649)
+21:36:13.088 TRC Setup backchannel track - Client RTP port: 48548, Server RTP port: 37648
+21:36:13.088 TRC UDP setup - Track type: video=false audio=false backchannel=true, Video port: 50890, Audio port: 42488, Server port: 37648
+21:36:13.088 TRC Client edadb8c8b94f9d93 setup count: 3
 
-21:19:50.877 TRC Sending RTSP response:
+21:36:13.088 TRC Sending RTSP response:
 RTSP/1.0 200 OK
 Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:19:50 GMT
-Transport: RTP/AVP;unicast;client_port=48292-48293;server_port=51634-51635
-Session: c9eaad77304b2a3d;timeout=60
+Date: Tue, 01 Dec 2026 20:36:13 GMT
 CSeq: 6
+Transport: RTP/AVP;unicast;client_port=48548-48549;server_port=37648-37649
+Session: edadb8c8b94f9d93;timeout=60
 
 
-21:19:50.878 TRC Received RTSP request:
+21:36:13.088 TRC Received RTSP request:
 PLAY rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
 CSeq: 7
 User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Session: c9eaad77304b2a3d
+Session: edadb8c8b94f9d93
 Range: npt=0.000-
 
 
-21:19:50.878 TRC Sending RTSP response:
+21:36:13.088 TRC Sending RTSP response:
 RTSP/1.0 200 OK
 Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:19:50 GMT
+Date: Tue, 01 Dec 2026 20:36:13 GMT
 Range: npt=0.000-
 CSeq: 7
-Session: c9eaad77304b2a3d
+Session: edadb8c8b94f9d93
 RTP-Info: url=rtsp://127.0.0.1:8554/domcek/hd;seq=1;rtptime=0
 
-21:19:50.878 INF Starting RTSP stream for client c9eaad77304b2a3d
-21:19:51.247 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:19:50.869724595Z t=+0.377s mqtt state=connected error=""
-21:19:51.247 TRC Connected to mqtt broker
-21:19:51.247 TRC Subscribing to topic: /av/u/EU1796156391062U3Y6Ci66MmBUGLLw2L86kODLnlf24B
-21:19:51.277 TRC Subscribed
-21:19:51.374 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:19:50.869724595Z t=+0.504s ice_server url="stun:63.184.216.23:3478" ttl_raw=0 fetched_at=2026-12-01T20:19:51.374559669Z
-21:19:51.374 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:19:50.869724595Z t=+0.504s ice_server url="stun:[2a05:d014:afa:af11:b37d:b5e0:ec4:e37a]:3478" ttl_raw=0 fetched_at=2026-12-01T20:19:51.374559669Z
-21:19:51.374 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:19:50.869724595Z t=+0.504s ice_server url="turn:51.89.10.37:3478" ttl_raw=36000 fetched_at=2026-12-01T20:19:51.374559669Z
-21:19:51.374 INF Stream settings - Resolution: hd, Type: 2, HEVC: true
-21:19:51.375 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:19:50.869724595Z t=+0.505s camera_wakeup mode=low_power
-21:19:51.407 TRC Sending WebRTC offer
-21:19:51.407 TRC Generated ICE candidate: candidate:1263905663 1 udp 2130706431 192.168.100.20 58324 typ host ufrag njaKnszkFsPCeBea generation 0
-21:19:51.443 TRC Generated ICE candidate: candidate:2304069726 1 udp 2130706431 100.126.147.98 48038 typ host ufrag njaKnszkFsPCeBea generation 0
-21:19:51.471 TRC Generated ICE candidate: candidate:323845327 1 udp 2130706431 fd7a:115c:a1e0::c334:9362 34923 typ host ufrag njaKnszkFsPCeBea generation 0
-21:19:51.471 TRC Received WebRTC answer
-21:19:51.472 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:19:50.869724595Z t=+0.602s ice_state=checking
-21:19:51.472 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:19:50.869724595Z t=+0.602s peer_state=connecting
-21:19:51.501 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 36480 typ srflx raddr 192.168.100.20 rport 36480 ufrag njaKnszkFsPCeBea generation 0
-21:19:51.531 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 58330 typ srflx raddr 192.168.100.20 rport 58330 ufrag njaKnszkFsPCeBea generation 0
-21:19:51.560 TRC Generated ICE candidate: candidate:1830461467 1 udp 1023 51.89.10.37 53528 typ relay raddr 192.168.100.20 rport 58895 ufrag njaKnszkFsPCeBea generation 0
-21:19:51.729 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:19:50.869724595Z t=+0.859s ice_state=connected
-21:19:51.729 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:19:50.869724595Z t=+0.859s ice_pair local_type=host local_protocol=udp remote_type=host remote_protocol=udp remote_address=63.180.32.137:50543
-21:19:51.755 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:19:50.869724595Z t=+0.884s peer_state=connected
-21:19:51.755 INF WebRTC connection established
-21:19:51.828 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:19:50.869724595Z t=+0.958s data_channel state=open
-21:19:52.470 INF WebRTC bridge started successfully for camera: domcek
-21:19:52.495 TRC Successfully sent first audio packet to UDP client c9eaad77304b2a3d on port 57502
-21:19:53.122 TRC Successfully sent first video RTP packet to UDP client c9eaad77304b2a3d on port 37324 (PT 95->96, SSRC 0, sequence 29371, timestamp 1841909999, 36 bytes)
+21:36:13.088 INF Starting RTSP stream for client edadb8c8b94f9d93
+21:36:19.024 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+5.940s mqtt state=connected error=""
+21:36:19.024 TRC Connected to mqtt broker
+21:36:19.024 TRC Subscribing to topic: /av/u/EU1796157378743yE0RLfJJxSiGBTqoPC814HCwulni4G
+21:36:19.052 TRC Subscribed
+21:36:19.166 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+6.082s ice_server url="stun:63.185.59.159:3478" ttl_raw=0 fetched_at=2026-12-01T20:36:19.16659272Z
+21:36:19.166 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+6.082s ice_server url="stun:[2a05:d014:afa:af10:b67f:fd17:3ced:761f]:3478" ttl_raw=0 fetched_at=2026-12-01T20:36:19.16659272Z
+21:36:19.166 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+6.082s ice_server url="turn:135.125.247.180:3478" ttl_raw=36000 fetched_at=2026-12-01T20:36:19.16659272Z
+21:36:19.166 INF Stream settings - Resolution: hd, Type: 2, HEVC: true, LowPower: 1
+21:36:19.167 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+6.083s camera_wakeup mode=low_power
+21:36:19.198 TRC Sending WebRTC offer
+21:36:19.199 TRC Generated ICE candidate: candidate:1263905663 1 udp 2130706431 192.168.100.20 42965 typ host ufrag mRdbPkuaHzkWumMe generation 0
+21:36:19.233 TRC Generated ICE candidate: candidate:2304069726 1 udp 2130706431 100.126.147.98 37500 typ host ufrag mRdbPkuaHzkWumMe generation 0
+21:36:19.263 TRC Generated ICE candidate: candidate:323845327 1 udp 2130706431 fd7a:115c:a1e0::c334:9362 56902 typ host ufrag mRdbPkuaHzkWumMe generation 0
+21:36:19.283 TRC Received WebRTC answer
+21:36:19.284 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+6.200s ice_state=checking
+21:36:19.285 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+6.200s peer_state=connecting
+21:36:19.293 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 58473 typ srflx raddr 192.168.100.20 rport 58473 ufrag mRdbPkuaHzkWumMe generation 0
+21:36:19.323 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 51295 typ srflx raddr 192.168.100.20 rport 51295 ufrag mRdbPkuaHzkWumMe generation 0
+21:36:19.337 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+6.253s ice_state=connected
+21:36:19.337 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+6.253s ice_pair local_type=host local_protocol=udp remote_type=host remote_protocol=udp remote_address=3.79.72.147:49230
+21:36:19.353 TRC Generated ICE candidate: candidate:2502674487 1 udp 1023 135.125.247.180 51167 typ relay raddr 192.168.100.20 rport 46201 ufrag mRdbPkuaHzkWumMe generation 0
+21:36:19.364 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+6.280s peer_state=connected
+21:36:19.364 INF WebRTC connection established
+21:36:19.440 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+6.356s data_channel state=open
 
-21:19:54.920 TRC Received RTSP request:
+21:36:23.623 TRC Received RTSP request:
+TEARDOWN rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
+Session: edadb8c8b94f9d93
+CSeq: 8
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+
+
+21:36:23.623 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:23 GMT
+CSeq: 8
+Session: edadb8c8b94f9d93
+
+21:36:23.623 INF Tearing down RTSP stream for client edadb8c8b94f9d93
+21:36:23.623 TRC Removed RTP client edadb8c8b94f9d93
+21:36:23.625 INF New RTSP connection established, session=33f4d5cabe8c32f6
+
+21:36:23.625 TRC Received RTSP request:
+OPTIONS rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
+CSeq: 2
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+
+21:36:23.625 INF New RTSP connection for camera: domcek (bf3b95cfacbfff9e9dvaw8)
+21:36:23.625 TRC Reusing existing stream for camera: domcek
+
+21:36:23.625 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:23 GMT
+Public: OPTIONS, DESCRIBE, SETUP, PLAY, TEARDOWN
+CSeq: 2
+
+
+21:36:23.625 TRC Received RTSP request:
+DESCRIBE rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
+CSeq: 3
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Accept: application/sdp
+
+
+21:36:23.626 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:23 GMT
+Cache-Control: no-cache
+CSeq: 3
+Content-Base: rtsp://127.0.0.1:8554/domcek/hd
+Content-Length: 468
+Content-Type: application/sdp
+v=0
+o=- 1796157383 1796157383 IN IP4 0.0.0.0
+s=Tuya Camera Stream
+c=IN IP4 0.0.0.0
+t=0 0
+a=control:*
+a=range:npt=0-
+m=video 0 RTP/AVP 96
+a=rtpmap:96 H265/90000
+a=fmtp:96 profile-id=1
+a=control:rtsp://127.0.0.1:8554/domcek/hd/video
+a=recvonly
+m=audio 0 RTP/AVP 8
+a=rtpmap:8 PCMA/8000
+a=control:rtsp://127.0.0.1:8554/domcek/hd/audio
+a=recvonly
+m=audio 0 RTP/AVP 8
+a=rtpmap:8 PCMA/8000
+a=control:rtsp://127.0.0.1:8554/domcek/hd/backchannel
+a=sendonly
+
+
+21:36:23.626 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/domcek/hd/video RTSP/1.0
+CSeq: 4
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP/TCP;unicast;interleaved=0-1
+
+21:36:23.626 TRC Setup track - Video: true, Audio: false, Backchannel: false
+21:36:23.626 TRC Setup video track - RTP channel: 0, RTCP channel: 1
+21:36:23.626 TRC Added TCP RTP client 33f4d5cabe8c32f6 (video channel:0, audio channel:2, back audio channel:4)
+21:36:23.626 TRC Client 33f4d5cabe8c32f6 setup count: 1
+
+21:36:23.626 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:23 GMT
+Transport: RTP/AVP/TCP;unicast;interleaved=0-1
+Session: 33f4d5cabe8c32f6;timeout=60
+CSeq: 4
+
+
+21:36:23.627 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/domcek/hd/audio RTSP/1.0
+CSeq: 5
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP/TCP;unicast;interleaved=2-3
+Session: 33f4d5cabe8c32f6
+
+21:36:23.627 TRC Setup track - Video: false, Audio: true, Backchannel: false
+21:36:23.627 TRC Setup audio track - RTP channel: 2, RTCP channel: 3
+21:36:23.627 TRC TCP client 33f4d5cabe8c32f6 already exists, updating channels (video:0->0, audio:2->2, back:4->4)
+21:36:23.627 TRC Client 33f4d5cabe8c32f6 setup count: 2
+
+21:36:23.627 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:23 GMT
+CSeq: 5
+Transport: RTP/AVP/TCP;unicast;interleaved=2-3
+Session: 33f4d5cabe8c32f6;timeout=60
+
+
+21:36:23.628 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/domcek/hd/backchannel RTSP/1.0
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP/TCP;unicast;interleaved=4-5
+Session: 33f4d5cabe8c32f6
+CSeq: 6
+
+21:36:23.629 TRC Setup track - Video: false, Audio: false, Backchannel: true
+21:36:23.629 TRC Setup backchannel track - RTP channel: 4, RTCP channel: 5
+21:36:23.629 TRC TCP client 33f4d5cabe8c32f6 already exists, updating channels (video:0->0, audio:2->2, back:4->4)
+21:36:23.629 TRC Client 33f4d5cabe8c32f6 setup count: 3
+
+21:36:23.629 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:23 GMT
+CSeq: 6
+Transport: RTP/AVP/TCP;unicast;interleaved=4-5
+Session: 33f4d5cabe8c32f6;timeout=60
+
+
+21:36:23.629 TRC Received RTSP request:
+PLAY rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
+CSeq: 7
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Session: 33f4d5cabe8c32f6
+Range: npt=0.000-
+
+
+21:36:23.629 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:23 GMT
+Range: npt=0.000-
+CSeq: 7
+Session: 33f4d5cabe8c32f6
+RTP-Info: url=rtsp://127.0.0.1:8554/domcek/hd;seq=1;rtptime=0
+
+21:36:23.629 INF Starting RTSP stream for client 33f4d5cabe8c32f6
+21:36:25.259 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+12.175s camera_wakeup mode=low_power retry=2
+21:36:31.294 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+18.209s camera_wakeup mode=low_power retry=3
+
+21:36:34.140 TRC Received RTSP request:
 TEARDOWN rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
 CSeq: 8
 User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
-Session: c9eaad77304b2a3d
+Session: 33f4d5cabe8c32f6
 
 
-21:19:54.921 TRC Sending RTSP response:
+21:36:34.140 TRC Sending RTSP response:
 RTSP/1.0 200 OK
 Server: TuyaIPCTerminal/1.0
-Date: Tue, 01 Dec 2026 20:19:54 GMT
+Date: Tue, 01 Dec 2026 20:36:34 GMT
+Session: 33f4d5cabe8c32f6
 CSeq: 8
-Session: c9eaad77304b2a3d
 
-21:19:54.921 INF Tearing down RTSP stream for client c9eaad77304b2a3d
-21:19:54.921 TRC Removed RTP client c9eaad77304b2a3d
-21:19:54.921 TRC Scheduling shutdown for camera domcek in 5s
-21:19:59.921 INF Executing delayed shutdown for camera domcek
-21:19:59.921 INF Stopping stream for camera: domcek
-21:19:59.921 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:19:50.869724595Z t=+9.051s shutdown source=rtsp_no_clients error=""
-21:19:59.921 INF Stopping WebRTC bridge for camera: domcek
-21:19:59.951 TRC RTPForwarder stopped and all clients cleared
-21:19:59.951 INF WebRTC bridge stopped for camera: domcek
-21:19:59.951 TRC Removed stream bf3b95cfacbfff9e9dvaw8-hd from server map
+21:36:34.140 INF Tearing down RTSP stream for client 33f4d5cabe8c32f6
+21:36:34.140 TRC Removed RTP client 33f4d5cabe8c32f6
+21:36:37.327 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+24.242s camera_wakeup mode=low_power retry=4
+21:36:42.415 INF New RTSP connection established, session=9cc069641fc04c36
+
+21:36:42.415 TRC Received RTSP request:
+OPTIONS rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+CSeq: 2
+
+21:36:42.416 INF New RTSP connection for camera: domcek (bf3b95cfacbfff9e9dvaw8)
+21:36:42.416 TRC Reusing existing stream for camera: domcek
+
+21:36:42.416 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:42 GMT
+Public: OPTIONS, DESCRIBE, SETUP, PLAY, TEARDOWN
+CSeq: 2
+
+
+21:36:42.416 TRC Received RTSP request:
+DESCRIBE rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
+CSeq: 3
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Accept: application/sdp
+
+
+21:36:42.416 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:42 GMT
+Cache-Control: no-cache
+CSeq: 3
+Content-Base: rtsp://127.0.0.1:8554/domcek/hd
+Content-Length: 468
+Content-Type: application/sdp
+v=0
+o=- 1796157402 1796157402 IN IP4 0.0.0.0
+s=Tuya Camera Stream
+c=IN IP4 0.0.0.0
+t=0 0
+a=control:*
+a=range:npt=0-
+m=video 0 RTP/AVP 96
+a=rtpmap:96 H265/90000
+a=fmtp:96 profile-id=1
+a=control:rtsp://127.0.0.1:8554/domcek/hd/video
+a=recvonly
+m=audio 0 RTP/AVP 8
+a=rtpmap:8 PCMA/8000
+a=control:rtsp://127.0.0.1:8554/domcek/hd/audio
+a=recvonly
+m=audio 0 RTP/AVP 8
+a=rtpmap:8 PCMA/8000
+a=control:rtsp://127.0.0.1:8554/domcek/hd/backchannel
+a=sendonly
+
+
+21:36:42.417 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/domcek/hd/video RTSP/1.0
+CSeq: 4
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP;unicast;client_port=38510-38511
+
+21:36:42.417 TRC Setup track - Video: true, Audio: false, Backchannel: false
+21:36:42.417 TRC Setup video track - Client RTP port: 38510, RTCP port: 38511
+21:36:42.417 TRC UDP setup - Track type: video=true audio=false backchannel=false, Video port: 38510, Audio port: 0, Server port: 0
+21:36:42.417 TRC Added UDP RTP client 9cc069641fc04c36 at 127.0.0.1 (video port:38510, audio port:0)
+21:36:42.417 TRC Client 9cc069641fc04c36 setup count: 1
+
+21:36:42.417 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:42 GMT
+Transport: RTP/AVP;unicast;client_port=38510-38511
+Session: 9cc069641fc04c36;timeout=60
+CSeq: 4
+
+
+21:36:42.418 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/domcek/hd/audio RTSP/1.0
+CSeq: 5
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP;unicast;client_port=37690-37691
+Session: 9cc069641fc04c36
+
+21:36:42.418 TRC Setup track - Video: false, Audio: true, Backchannel: false
+21:36:42.418 TRC Setup audio track - Client RTP port: 37690, RTCP port: 37691
+21:36:42.418 TRC UDP setup - Track type: video=false audio=true backchannel=false, Video port: 38510, Audio port: 37690, Server port: 0
+21:36:42.418 TRC Added UDP RTP client 9cc069641fc04c36 at 127.0.0.1 (video port:38510, audio port:37690)
+21:36:42.418 TRC Client 9cc069641fc04c36 setup count: 2
+
+21:36:42.418 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:42 GMT
+CSeq: 5
+Transport: RTP/AVP;unicast;client_port=37690-37691
+Session: 9cc069641fc04c36;timeout=60
+
+
+21:36:42.419 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/domcek/hd/backchannel RTSP/1.0
+Transport: RTP/AVP;unicast;client_port=42656-42657
+Session: 9cc069641fc04c36
+CSeq: 6
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+
+21:36:42.419 TRC Setup track - Video: false, Audio: false, Backchannel: true
+21:36:42.419 TRC Setup UDP backchannel for client 9cc069641fc04c36 (client ports:42656-42657, server ports:47168-47169)
+21:36:42.419 TRC Setup backchannel track - Client RTP port: 42656, Server RTP port: 47168
+21:36:42.419 TRC UDP setup - Track type: video=false audio=false backchannel=true, Video port: 38510, Audio port: 37690, Server port: 47168
+21:36:42.419 TRC Client 9cc069641fc04c36 setup count: 3
+
+21:36:42.419 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:42 GMT
+Session: 9cc069641fc04c36;timeout=60
+CSeq: 6
+Transport: RTP/AVP;unicast;client_port=42656-42657;server_port=47168-47169
+
+
+21:36:42.419 TRC Received RTSP request:
+PLAY rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
+CSeq: 7
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Session: 9cc069641fc04c36
+Range: npt=0.000-
+
+
+21:36:42.419 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:42 GMT
+CSeq: 7
+Session: 9cc069641fc04c36
+RTP-Info: url=rtsp://127.0.0.1:8554/domcek/hd;seq=1;rtptime=0
+Range: npt=0.000-
+
+21:36:42.422 INF Starting RTSP stream for client 9cc069641fc04c36
+21:36:43.358 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+30.273s camera_wakeup mode=low_power retry=5
+21:36:49.229 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:13.084920517Z t=+36.145s shutdown source=start error="failed to establish connection: timed out after 30s waiting for the camera stream"
+21:36:49.259 ERR Failed to start WebRTC bridge error="failed to establish connection: timed out after 30s waiting for the camera stream"
+21:36:49.259 INF Stopping WebRTC bridge for camera: domcek
+21:36:49.259 TRC RTPForwarder stopped and all clients cleared
+21:36:49.259 INF WebRTC bridge stopped for camera: domcek
+21:36:49.259 INF Closing RTSP session 9cc069641fc04c36: stream for camera domcek failed
+21:36:49.259 TRC Removed stream bf3b95cfacbfff9e9dvaw8-hd from server map
+21:36:52.931 INF New RTSP connection established, session=2934dbdb039805a8
+21:36:52.931 ERR Error parsing initial RTSP request error="failed to read request line: EOF"
+21:36:52.932 INF New RTSP connection established, session=447e82734ed2c7d4
+
+21:36:52.932 TRC Received RTSP request:
+OPTIONS rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+CSeq: 2
+
+21:36:52.933 INF New RTSP connection for camera: domcek (bf3b95cfacbfff9e9dvaw8)
+21:36:52.933 INF Created new stream for camera: domcek
+
+21:36:52.933 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:52 GMT
+Public: OPTIONS, DESCRIBE, SETUP, PLAY, TEARDOWN
+CSeq: 2
+
+21:36:52.933 INF Starting stream for camera: domcek
+21:36:52.933 INF Starting WebRTC bridge for camera: domcek
+
+21:36:52.933 TRC Received RTSP request:
+DESCRIBE rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
+CSeq: 3
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Accept: application/sdp
+
+
+21:36:52.933 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:52 GMT
+Cache-Control: no-cache
+CSeq: 3
+Content-Base: rtsp://127.0.0.1:8554/domcek/hd
+Content-Length: 468
+Content-Type: application/sdp
+v=0
+o=- 1796157412 1796157412 IN IP4 0.0.0.0
+s=Tuya Camera Stream
+c=IN IP4 0.0.0.0
+t=0 0
+a=control:*
+a=range:npt=0-
+m=video 0 RTP/AVP 96
+a=rtpmap:96 H265/90000
+a=fmtp:96 profile-id=1
+a=control:rtsp://127.0.0.1:8554/domcek/hd/video
+a=recvonly
+m=audio 0 RTP/AVP 8
+a=rtpmap:8 PCMA/8000
+a=control:rtsp://127.0.0.1:8554/domcek/hd/audio
+a=recvonly
+m=audio 0 RTP/AVP 8
+a=rtpmap:8 PCMA/8000
+a=control:rtsp://127.0.0.1:8554/domcek/hd/backchannel
+a=sendonly
+
+
+21:36:52.934 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/domcek/hd/video RTSP/1.0
+CSeq: 4
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP/TCP;unicast;interleaved=0-1
+
+21:36:52.934 TRC Setup track - Video: true, Audio: false, Backchannel: false
+21:36:52.934 TRC Setup video track - RTP channel: 0, RTCP channel: 1
+21:36:52.934 TRC Added TCP RTP client 447e82734ed2c7d4 (video channel:0, audio channel:2, back audio channel:4)
+21:36:52.934 TRC Client 447e82734ed2c7d4 setup count: 1
+
+21:36:52.934 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:52 GMT
+CSeq: 4
+Transport: RTP/AVP/TCP;unicast;interleaved=0-1
+Session: 447e82734ed2c7d4;timeout=60
+
+
+21:36:52.935 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/domcek/hd/audio RTSP/1.0
+CSeq: 5
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP/TCP;unicast;interleaved=2-3
+Session: 447e82734ed2c7d4
+
+21:36:52.935 TRC Setup track - Video: false, Audio: true, Backchannel: false
+21:36:52.935 TRC Setup audio track - RTP channel: 2, RTCP channel: 3
+21:36:52.935 TRC TCP client 447e82734ed2c7d4 already exists, updating channels (video:0->0, audio:2->2, back:4->4)
+21:36:52.936 TRC Client 447e82734ed2c7d4 setup count: 2
+
+21:36:52.936 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:52 GMT
+CSeq: 5
+Transport: RTP/AVP/TCP;unicast;interleaved=2-3
+Session: 447e82734ed2c7d4;timeout=60
+
+
+21:36:52.936 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/domcek/hd/backchannel RTSP/1.0
+CSeq: 6
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP/TCP;unicast;interleaved=4-5
+Session: 447e82734ed2c7d4
+
+21:36:52.937 TRC Setup track - Video: false, Audio: false, Backchannel: true
+21:36:52.937 TRC Setup backchannel track - RTP channel: 4, RTCP channel: 5
+21:36:52.937 TRC TCP client 447e82734ed2c7d4 already exists, updating channels (video:0->0, audio:2->2, back:4->4)
+21:36:52.937 TRC Client 447e82734ed2c7d4 setup count: 3
+
+21:36:52.937 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:52 GMT
+CSeq: 6
+Transport: RTP/AVP/TCP;unicast;interleaved=4-5
+Session: 447e82734ed2c7d4;timeout=60
+
+
+21:36:52.937 TRC Received RTSP request:
+PLAY rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
+Session: 447e82734ed2c7d4
+Range: npt=0.000-
+CSeq: 7
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+
+
+21:36:52.937 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:36:52 GMT
+CSeq: 7
+Session: 447e82734ed2c7d4
+RTP-Info: url=rtsp://127.0.0.1:8554/domcek/hd;seq=1;rtptime=0
+Range: npt=0.000-
+
+21:36:52.938 INF Starting RTSP stream for client 447e82734ed2c7d4
+21:36:53.248 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+0.315s mqtt state=connected error=""
+21:36:53.248 TRC Connected to mqtt broker
+21:36:53.248 TRC Subscribing to topic: /av/u/EU17961574130669apaI7LhLzB4jcisfwhr4IcF2iyLtZ
+21:36:53.277 TRC Subscribed
+21:36:53.383 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+0.450s ice_server url="stun:18.157.226.209:3478" ttl_raw=0 fetched_at=2026-12-01T20:36:53.383193006Z
+21:36:53.383 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+0.450s ice_server url="stun:[2a05:d014:afa:af10:9a8a:756e:9087:735e]:3478" ttl_raw=0 fetched_at=2026-12-01T20:36:53.383193006Z
+21:36:53.383 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+0.450s ice_server url="turn:135.125.247.180:3478" ttl_raw=36000 fetched_at=2026-12-01T20:36:53.383193006Z
+21:36:53.383 INF Stream settings - Resolution: hd, Type: 2, HEVC: true, LowPower: 1
+21:36:53.384 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+0.450s camera_wakeup mode=low_power
+21:36:53.414 TRC Sending WebRTC offer
+21:36:53.415 TRC Generated ICE candidate: candidate:1263905663 1 udp 2130706431 192.168.100.20 50176 typ host ufrag nebIbRQpKTAlZcyG generation 0
+21:36:53.449 TRC Generated ICE candidate: candidate:2304069726 1 udp 2130706431 100.126.147.98 53694 typ host ufrag nebIbRQpKTAlZcyG generation 0
+21:36:53.480 TRC Generated ICE candidate: candidate:323845327 1 udp 2130706431 fd7a:115c:a1e0::c334:9362 55925 typ host ufrag nebIbRQpKTAlZcyG generation 0
+21:36:53.480 TRC Received WebRTC answer
+21:36:53.481 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+0.548s ice_state=checking
+21:36:53.481 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+0.548s peer_state=connecting
+21:36:53.511 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 38938 typ srflx raddr 192.168.100.20 rport 38938 ufrag nebIbRQpKTAlZcyG generation 0
+21:36:53.541 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 48917 typ srflx raddr 192.168.100.20 rport 48917 ufrag nebIbRQpKTAlZcyG generation 0
+21:36:53.575 TRC Generated ICE candidate: candidate:2502674487 1 udp 1023 135.125.247.180 64700 typ relay raddr 192.168.100.20 rport 47603 ufrag nebIbRQpKTAlZcyG generation 0
+21:36:53.735 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+0.802s ice_state=connected
+21:36:53.735 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+0.802s ice_pair local_type=host local_protocol=udp remote_type=host remote_protocol=udp remote_address=3.79.72.147:61338
+21:36:53.761 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+0.828s peer_state=connected
+21:36:53.762 INF WebRTC connection established
+21:36:53.837 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+0.903s data_channel state=open
+21:36:59.477 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+6.544s camera_wakeup mode=low_power retry=2
+
+21:37:03.446 TRC Received RTSP request:
+TEARDOWN rtsp://127.0.0.1:8554/domcek/hd RTSP/1.0
+CSeq: 8
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Session: 447e82734ed2c7d4
+
+
+21:37:03.446 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:03 GMT
+CSeq: 8
+Session: 447e82734ed2c7d4
+
+21:37:03.446 INF Tearing down RTSP stream for client 447e82734ed2c7d4
+21:37:03.446 TRC Removed RTP client 447e82734ed2c7d4
+21:37:05.508 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+12.575s camera_wakeup mode=low_power retry=3
+21:37:11.539 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+18.606s camera_wakeup mode=low_power retry=4
+21:37:17.570 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+24.637s camera_wakeup mode=low_power retry=5
+21:37:23.446 INF stream_diag camera="domcek" resolution="hd" stream_id=2026-12-01T20:36:52.93342318Z t=+30.513s shutdown source=start error="failed to establish connection: timed out after 30s waiting for the camera stream"
+21:37:23.477 ERR Failed to start WebRTC bridge error="failed to establish connection: timed out after 30s waiting for the camera stream"
+21:37:23.477 INF Stopping WebRTC bridge for camera: domcek
+21:37:23.477 TRC RTPForwarder stopped and all clients cleared
+21:37:23.477 INF WebRTC bridge stopped for camera: domcek
+21:37:23.477 TRC Removed stream bf3b95cfacbfff9e9dvaw8-hd from server map
+21:37:23.790 INF New RTSP connection established, session=40ea913acc33eb20
+
+21:37:23.790 TRC Received RTSP request:
+OPTIONS rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
+CSeq: 2
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+
+21:37:23.791 INF New RTSP connection for camera: kopec (bf7c11807115bdfc93lktb)
+21:37:23.791 INF Created new stream for camera: kopec
+
+21:37:23.791 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:23 GMT
+Public: OPTIONS, DESCRIBE, SETUP, PLAY, TEARDOWN
+CSeq: 2
+
+21:37:23.791 INF Starting stream for camera: kopec
+21:37:23.791 INF Starting WebRTC bridge for camera: kopec
+
+21:37:23.792 TRC Received RTSP request:
+DESCRIBE rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
+CSeq: 3
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Accept: application/sdp
+
+
+21:37:23.792 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:23 GMT
+Cache-Control: no-cache
+CSeq: 3
+Content-Base: rtsp://127.0.0.1:8554/kopec/hd
+Content-Length: 497
+Content-Type: application/sdp
+v=0
+o=- 1796157443 1796157443 IN IP4 0.0.0.0
+s=Tuya Camera Stream
+c=IN IP4 0.0.0.0
+t=0 0
+a=control:*
+a=range:npt=0-
+m=video 0 RTP/AVP 96
+a=rtpmap:96 H264/90000
+a=fmtp:96 packetization-mode=1;profile-level-id=42001e
+a=control:rtsp://127.0.0.1:8554/kopec/hd/video
+a=recvonly
+m=audio 0 RTP/AVP 8
+a=rtpmap:8 PCMA/8000
+a=control:rtsp://127.0.0.1:8554/kopec/hd/audio
+a=recvonly
+m=audio 0 RTP/AVP 8
+a=rtpmap:8 PCMA/8000
+a=control:rtsp://127.0.0.1:8554/kopec/hd/backchannel
+a=sendonly
+
+
+21:37:23.792 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/kopec/hd/video RTSP/1.0
+CSeq: 4
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP;unicast;client_port=52408-52409
+
+21:37:23.792 TRC Setup track - Video: true, Audio: false, Backchannel: false
+21:37:23.792 TRC Setup video track - Client RTP port: 52408, RTCP port: 52409
+21:37:23.792 TRC UDP setup - Track type: video=true audio=false backchannel=false, Video port: 52408, Audio port: 0, Server port: 0
+21:37:23.792 TRC Added UDP RTP client 40ea913acc33eb20 at 127.0.0.1 (video port:52408, audio port:0)
+21:37:23.792 TRC Client 40ea913acc33eb20 setup count: 1
+
+21:37:23.793 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:23 GMT
+CSeq: 4
+Transport: RTP/AVP;unicast;client_port=52408-52409
+Session: 40ea913acc33eb20;timeout=60
+
+
+21:37:23.793 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/kopec/hd/audio RTSP/1.0
+CSeq: 5
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP;unicast;client_port=43618-43619
+Session: 40ea913acc33eb20
+
+21:37:23.793 TRC Setup track - Video: false, Audio: true, Backchannel: false
+21:37:23.793 TRC Setup audio track - Client RTP port: 43618, RTCP port: 43619
+21:37:23.793 TRC UDP setup - Track type: video=false audio=true backchannel=false, Video port: 52408, Audio port: 43618, Server port: 0
+21:37:23.793 TRC Added UDP RTP client 40ea913acc33eb20 at 127.0.0.1 (video port:52408, audio port:43618)
+21:37:23.793 TRC Client 40ea913acc33eb20 setup count: 2
+
+21:37:23.793 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:23 GMT
+CSeq: 5
+Transport: RTP/AVP;unicast;client_port=43618-43619
+Session: 40ea913acc33eb20;timeout=60
+
+
+21:37:23.794 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/kopec/hd/backchannel RTSP/1.0
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP;unicast;client_port=57602-57603
+Session: 40ea913acc33eb20
+CSeq: 6
+
+21:37:23.794 TRC Setup track - Video: false, Audio: false, Backchannel: true
+21:37:23.794 TRC Setup UDP backchannel for client 40ea913acc33eb20 (client ports:57602-57603, server ports:52504-52505)
+21:37:23.796 TRC Setup backchannel track - Client RTP port: 57602, Server RTP port: 52504
+21:37:23.796 TRC UDP setup - Track type: video=false audio=false backchannel=true, Video port: 52408, Audio port: 43618, Server port: 52504
+21:37:23.796 TRC Client 40ea913acc33eb20 setup count: 3
+
+21:37:23.796 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:23 GMT
+CSeq: 6
+Transport: RTP/AVP;unicast;client_port=57602-57603;server_port=52504-52505
+Session: 40ea913acc33eb20;timeout=60
+
+
+21:37:23.797 TRC Received RTSP request:
+PLAY rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
+CSeq: 7
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Session: 40ea913acc33eb20
+Range: npt=0.000-
+
+
+21:37:23.797 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:23 GMT
+Session: 40ea913acc33eb20
+RTP-Info: url=rtsp://127.0.0.1:8554/kopec/hd;seq=1;rtptime=0
+Range: npt=0.000-
+CSeq: 7
+
+21:37:23.798 INF Starting RTSP stream for client 40ea913acc33eb20
+21:37:24.081 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+0.290s mqtt state=connected error=""
+21:37:24.081 TRC Connected to mqtt broker
+21:37:24.081 TRC Subscribing to topic: /av/u/EU1796157443893Ivc286WZMydgYqyg2MJeX1FZ6Dt781
+21:37:24.113 TRC Subscribed
+21:37:24.213 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+0.422s ice_server url="stun:18.195.219.216:3478" ttl_raw=0 fetched_at=2026-12-01T20:37:24.213121188Z
+21:37:24.213 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+0.422s ice_server url="stun:[2a05:d014:afa:af11:a40c:1af:b9a:260c]:3478" ttl_raw=0 fetched_at=2026-12-01T20:37:24.213121188Z
+21:37:24.213 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+0.422s ice_server url="turn:135.125.246.162:3478" ttl_raw=36000 fetched_at=2026-12-01T20:37:24.213121188Z
+21:37:24.213 INF Stream settings - Resolution: hd, Type: 2, HEVC: false, LowPower: 1
+21:37:24.213 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+0.423s camera_wakeup mode=low_power
+21:37:24.246 TRC Sending WebRTC offer
+21:37:24.247 TRC Generated ICE candidate: candidate:1263905663 1 udp 2130706431 192.168.100.20 41499 typ host ufrag hdAkTShrYoCkrOLl generation 0
+21:37:24.283 TRC Generated ICE candidate: candidate:2304069726 1 udp 2130706431 100.126.147.98 47887 typ host ufrag hdAkTShrYoCkrOLl generation 0
+21:37:24.315 TRC Generated ICE candidate: candidate:323845327 1 udp 2130706431 fd7a:115c:a1e0::c334:9362 33557 typ host ufrag hdAkTShrYoCkrOLl generation 0
+21:37:24.345 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 60471 typ srflx raddr 192.168.100.20 rport 60471 ufrag hdAkTShrYoCkrOLl generation 0
+21:37:24.377 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 35799 typ srflx raddr 192.168.100.20 rport 35799 ufrag hdAkTShrYoCkrOLl generation 0
+21:37:24.409 TRC Generated ICE candidate: candidate:3264933476 1 udp 1023 135.125.246.162 52301 typ relay raddr 192.168.100.20 rport 46757 ufrag hdAkTShrYoCkrOLl generation 0
+21:37:30.312 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+6.521s camera_wakeup mode=low_power retry=2
+21:37:34.289 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+10.498s low_power_startup_retry attempt=2 error="failed to establish connection: camera client disconnected"
+
+21:37:34.307 TRC Received RTSP request:
+TEARDOWN rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Session: 40ea913acc33eb20
+CSeq: 8
+
+
+21:37:34.308 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:34 GMT
+Session: 40ea913acc33eb20
+CSeq: 8
+
+21:37:34.308 INF Tearing down RTSP stream for client 40ea913acc33eb20
+21:37:34.308 TRC Removed RTP client 40ea913acc33eb20
+21:37:34.309 INF New RTSP connection established, session=7fb79b37fdec9e17
+
+21:37:34.309 TRC Received RTSP request:
+OPTIONS rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
+CSeq: 2
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+
+21:37:34.310 INF New RTSP connection for camera: kopec (bf7c11807115bdfc93lktb)
+21:37:34.310 TRC Reusing existing stream for camera: kopec
+
+21:37:34.310 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:34 GMT
+Public: OPTIONS, DESCRIBE, SETUP, PLAY, TEARDOWN
+CSeq: 2
+
+
+21:37:34.310 TRC Received RTSP request:
+DESCRIBE rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
+CSeq: 3
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Accept: application/sdp
+
+
+21:37:34.310 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:34 GMT
+Content-Base: rtsp://127.0.0.1:8554/kopec/hd
+Cache-Control: no-cache
+CSeq: 3
+Content-Length: 497
+Content-Type: application/sdp
+v=0
+o=- 1796157454 1796157454 IN IP4 0.0.0.0
+s=Tuya Camera Stream
+c=IN IP4 0.0.0.0
+t=0 0
+a=control:*
+a=range:npt=0-
+m=video 0 RTP/AVP 96
+a=rtpmap:96 H264/90000
+a=fmtp:96 packetization-mode=1;profile-level-id=42001e
+a=control:rtsp://127.0.0.1:8554/kopec/hd/video
+a=recvonly
+m=audio 0 RTP/AVP 8
+a=rtpmap:8 PCMA/8000
+a=control:rtsp://127.0.0.1:8554/kopec/hd/audio
+a=recvonly
+m=audio 0 RTP/AVP 8
+a=rtpmap:8 PCMA/8000
+a=control:rtsp://127.0.0.1:8554/kopec/hd/backchannel
+a=sendonly
+
+
+21:37:34.311 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/kopec/hd/video RTSP/1.0
+CSeq: 4
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP/TCP;unicast;interleaved=0-1
+
+21:37:34.311 TRC Setup track - Video: true, Audio: false, Backchannel: false
+21:37:34.311 TRC Setup video track - RTP channel: 0, RTCP channel: 1
+21:37:34.311 TRC Added TCP RTP client 7fb79b37fdec9e17 (video channel:0, audio channel:2, back audio channel:4)
+21:37:34.311 TRC Client 7fb79b37fdec9e17 setup count: 1
+
+21:37:34.311 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:34 GMT
+CSeq: 4
+Transport: RTP/AVP/TCP;unicast;interleaved=0-1
+Session: 7fb79b37fdec9e17;timeout=60
+
+
+21:37:34.312 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/kopec/hd/audio RTSP/1.0
+CSeq: 5
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP/TCP;unicast;interleaved=2-3
+Session: 7fb79b37fdec9e17
+
+21:37:34.313 TRC Setup track - Video: false, Audio: true, Backchannel: false
+21:37:34.313 TRC Setup audio track - RTP channel: 2, RTCP channel: 3
+21:37:34.313 TRC TCP client 7fb79b37fdec9e17 already exists, updating channels (video:0->0, audio:2->2, back:4->4)
+21:37:34.313 TRC Client 7fb79b37fdec9e17 setup count: 2
+
+21:37:34.313 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:34 GMT
+CSeq: 5
+Transport: RTP/AVP/TCP;unicast;interleaved=2-3
+Session: 7fb79b37fdec9e17;timeout=60
+
+
+21:37:34.314 TRC Received RTSP request:
+SETUP rtsp://127.0.0.1:8554/kopec/hd/backchannel RTSP/1.0
+CSeq: 6
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Transport: RTP/AVP/TCP;unicast;interleaved=4-5
+Session: 7fb79b37fdec9e17
+
+21:37:34.314 TRC Setup track - Video: false, Audio: false, Backchannel: true
+21:37:34.314 TRC Setup backchannel track - RTP channel: 4, RTCP channel: 5
+21:37:34.314 TRC TCP client 7fb79b37fdec9e17 already exists, updating channels (video:0->0, audio:2->2, back:4->4)
+21:37:34.314 TRC Client 7fb79b37fdec9e17 setup count: 3
+
+21:37:34.314 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:34 GMT
+CSeq: 6
+Transport: RTP/AVP/TCP;unicast;interleaved=4-5
+Session: 7fb79b37fdec9e17;timeout=60
+
+
+21:37:34.315 TRC Received RTSP request:
+PLAY rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
+CSeq: 7
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Session: 7fb79b37fdec9e17
+Range: npt=0.000-
+
+
+21:37:34.315 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:34 GMT
+Range: npt=0.000-
+CSeq: 7
+Session: 7fb79b37fdec9e17
+RTP-Info: url=rtsp://127.0.0.1:8554/kopec/hd;seq=1;rtptime=0
+
+21:37:34.315 INF Starting RTSP stream for client 7fb79b37fdec9e17
+21:37:35.614 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+11.823s mqtt state=connected error=""
+21:37:35.614 TRC Connected to mqtt broker
+21:37:35.614 TRC Subscribing to topic: /av/u/EU17961574554479C9WLdAYniz3vql3dEb5xqmNxB9Q3v
+21:37:35.642 TRC Subscribed
+21:37:35.734 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+11.943s ice_server url="stun:18.157.226.209:3478" ttl_raw=0 fetched_at=2026-12-01T20:37:35.734132535Z
+21:37:35.734 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+11.943s ice_server url="stun:[2a05:d014:afa:af10:9a8a:756e:9087:735e]:3478" ttl_raw=0 fetched_at=2026-12-01T20:37:35.734132535Z
+21:37:35.734 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+11.943s ice_server url="turn:135.125.244.173:3478" ttl_raw=36000 fetched_at=2026-12-01T20:37:35.734132535Z
+21:37:35.734 INF Stream settings - Resolution: hd, Type: 2, HEVC: false, LowPower: 1
+21:37:35.734 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+11.943s camera_wakeup mode=low_power
+21:37:35.767 TRC Sending WebRTC offer
+21:37:35.768 TRC Generated ICE candidate: candidate:1263905663 1 udp 2130706431 192.168.100.20 43211 typ host ufrag uudEwQrBNtzQmMiM generation 0
+21:37:35.803 TRC Generated ICE candidate: candidate:2304069726 1 udp 2130706431 100.126.147.98 33721 typ host ufrag uudEwQrBNtzQmMiM generation 0
+21:37:35.833 TRC Generated ICE candidate: candidate:323845327 1 udp 2130706431 fd7a:115c:a1e0::c334:9362 45976 typ host ufrag uudEwQrBNtzQmMiM generation 0
+21:37:35.862 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 49744 typ srflx raddr 192.168.100.20 rport 49744 ufrag uudEwQrBNtzQmMiM generation 0
+21:37:35.893 TRC Generated ICE candidate: candidate:3483614191 1 udp 1694498815 178.143.195.69 53615 typ srflx raddr 192.168.100.20 rport 53615 ufrag uudEwQrBNtzQmMiM generation 0
+21:37:35.925 TRC Generated ICE candidate: candidate:441466103 1 udp 1023 135.125.244.173 51838 typ relay raddr 192.168.100.20 rport 50466 ufrag uudEwQrBNtzQmMiM generation 0
+21:37:35.925 TRC Received WebRTC answer
+21:37:35.925 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+12.134s ice_state=checking
+21:37:35.925 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+12.134s peer_state=connecting
+21:37:36.029 TRC Received ICE candidate: candidate:1719523076 1 UDP 2130706431 192.168.5.101 53967 typ host
+21:37:36.029 TRC Adding ICE candidate: candidate:1719523076 1 UDP 2130706431 192.168.5.101 53967 typ host
+21:37:36.091 TRC Received ICE candidate: candidate:806712800 1 UDP 1694498815 85.237.234.132 9150 typ srflx
+21:37:36.091 TRC Adding ICE candidate: candidate:806712800 1 UDP 1694498815 85.237.234.132 9150 typ srflx
+21:37:36.161 TRC Received ICE candidate: candidate:483953572 1 UDP 16777215 135.125.244.173 53383 typ relay
+21:37:36.161 TRC Adding ICE candidate: candidate:483953572 1 UDP 16777215 135.125.244.173 53383 typ relay
+21:37:36.162 TRC Received ICE candidate: 
+21:37:36.463 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+12.672s ice_pair local_type=host local_protocol=udp remote_type=relay remote_protocol=udp remote_address=135.125.244.173:53383
+21:37:36.463 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+12.672s ice_state=connected
+21:37:36.899 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+13.108s peer_state=connected
+21:37:36.899 INF WebRTC connection established
+21:37:36.929 INF WebRTC bridge started successfully for camera: kopec
+21:37:37.020 TRC Received track: audio/PCMU, PayloadType: 0
+21:37:37.020 TRC Setup backchannel track
+21:37:37.021 TRC Starting audio track handler
+21:37:37.021 TRC Successfully sent first audio packet to TCP client 7fb79b37fdec9e17 on channel 2
+21:37:37.024 TRC Received track: video/H264, PayloadType: 96
+21:37:37.024 TRC Starting video track handler
+21:37:37.544 TRC Successfully sent first video RTP packet to TCP client 7fb79b37fdec9e17 on channel 0 (PT 96->96, SSRC 885683400, sequence 12607, timestamp 1021230, 49 bytes)
+
+21:37:40.590 TRC Received RTSP request:
+TEARDOWN rtsp://127.0.0.1:8554/kopec/hd RTSP/1.0
+CSeq: 8
+User-Agent: LibVLC/3.0.24 (LIVE555 Streaming Media v2026.06.24)
+Session: 7fb79b37fdec9e17
+
+
+21:37:40.590 TRC Sending RTSP response:
+RTSP/1.0 200 OK
+Server: TuyaIPCTerminal/1.0
+Date: Tue, 01 Dec 2026 20:37:40 GMT
+CSeq: 8
+Session: 7fb79b37fdec9e17
+
+21:37:40.590 INF Tearing down RTSP stream for client 7fb79b37fdec9e17
+21:37:40.590 TRC Removed RTP client 7fb79b37fdec9e17
+21:37:40.590 TRC Scheduling shutdown for camera kopec in 5s
+21:37:45.591 INF Executing delayed shutdown for camera kopec
+21:37:45.591 INF Stopping stream for camera: kopec
+21:37:45.591 INF stream_diag camera="kopec" resolution="hd" stream_id=2026-12-01T20:37:23.791197586Z t=+21.800s shutdown source=rtsp_no_clients error=""
+21:37:45.591 INF Stopping WebRTC bridge for camera: kopec
+21:37:45.621 TRC RTPForwarder stopped and all clients cleared
+21:37:45.621 INF WebRTC bridge stopped for camera: kopec
+21:37:45.621 TRC Removed stream bf7c11807115bdfc93lktb-hd from server map
