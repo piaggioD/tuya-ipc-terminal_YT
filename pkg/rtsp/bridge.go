@@ -135,11 +135,11 @@ func (wb *bridgeSession) active() bool {
 
 // startTimeout bounds each wait in Start (MQTT connect, camera handshake), so a
 // camera that never completes the handshake cannot keep a stream "starting".
-var startTimeout = 30 * time.Second
+var startTimeout = 60 * time.Second
 
 const (
 	lowPowerStartupMaxAttempts = 3
-	lowPowerStartupTimeout     = 60 * time.Second
+	lowPowerStartupTimeout     = 120 * time.Second
 )
 
 var lowPowerStartupRetryDelay = time.Second
